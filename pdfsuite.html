@@ -1,0 +1,2324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSC Crewing Services Philippines - Crew Reference &amp; Document Tools</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.1.0/tesseract.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Video Fullscreen */
+        #bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 30px;
+            width: 100%;
+            max-width: 450px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(59, 130, 246, 0.15);
+            text-align: center;
+        }
+
+        /* Tab Navigation */
+        .tabs {
+            display: flex;
+            background: #f1f5f9;
+            padding: 6px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            flex: 1 1 calc(25% - 4px);
+            padding: 10px 4px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-weight: 600;
+            color: #64748b;
+            border-radius: 12px;
+            transition: 0.3s ease;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: #3b82f6;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .tool-section {
+            display: none;
+        }
+
+        .tool-section.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h3 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+
+        .sub-text {
+            font-size: 13px;
+            color: #94a3b8;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Common Styling */
+        input[type="file"] {
+            width: 100%;
+            padding: 18px;
+            margin-bottom: 20px;
+            border: 2px dashed #bfdbfe;
+            border-radius: 15px;
+            background: #f8fbff;
+            cursor: pointer;
+            box-sizing: border-box;
+            font-size: 13px;
+            color: #1e3a8a;
+        }
+
+        .mode-container {
+            text-align: left;
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .mode-container label {
+            display: flex;
+            align-items: center;
+            padding: 6px 0;
+            cursor: pointer;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        input[type="radio"] {
+            margin-right: 12px;
+            accent-color: #3b82f6;
+        }
+
+        /* Shared Progress Bar */
+        #progress-container {
+            display: none;
+            margin: 20px 0;
+        }
+
+        .progress-bg {
+            background: #e2e8f0;
+            border-radius: 10px;
+            height: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, #60a5fa, #3b82f6);
+            height: 100%;
+            width: 0%;
+            transition: width 0.3s;
+        }
+
+        #status-text {
+            font-size: 12px;
+            color: #3b82f6;
+            margin-top: 8px;
+            display: block;
+            font-weight: 500;
+        }
+
+        /* Main Buttons */
+        .main-btn {
+            width: 100%;
+            background-color: #3b82f6;
+            color: white;
+            padding: 16px;
+            border: none;
+            border-radius: 15px;
+            font-weight: 700;
+            font-size: 15px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(59, 130, 246, 0.25);
+            transition: 0.3s;
+        }
+
+        .main-btn:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .main-btn:disabled {
+            background-color: #cbd5e1;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .reset-link {
+            display: inline-block;
+            margin-top: 20px;
+            background: none;
+            border: none;
+            color: #94a3b8;
+            font-size: 13px;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .reset-link:hover {
+            color: #64748b;
+        }
+
+        .home-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+
+            padding: 12px 18px;
+
+            border: none;
+            border-radius: 16px;
+
+            background: rgba(255, 255, 255, 0.12);
+            color: white;
+
+            font-weight: 600;
+            letter-spacing: 1px;
+
+            backdrop-filter: blur(10px);
+
+            border: 1px solid rgba(255, 255, 255, 0.15);
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            z-index: 999;
+        }
+
+        .home-btn:hover {
+            background: rgba(255, 255, 255, 0.22);
+            transform: translateY(-2px);
+        }
+    
+        .tab-btn .ico {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 3px;
+        }
+
+        /* Rotate Tool */
+        .rotate-all-row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .mini-btn {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #bfdbfe;
+            background: #f8fbff;
+            color: #3b82f6;
+            font-weight: 600;
+            font-size: 13px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .mini-btn:hover {
+            background: #dbeafe;
+        }
+
+        .rotate-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            max-height: 320px;
+            overflow-y: auto;
+            padding: 12px;
+            margin-bottom: 20px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 15px;
+        }
+
+        .rotate-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .rotate-thumb {
+            width: 100%;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .rotate-thumb canvas {
+            max-width: 100%;
+            max-height: 100%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+            background: #fff;
+        }
+
+        .rotate-label {
+            font-size: 11px;
+            color: #64748b;
+        }
+
+        .rotate-btns {
+            display: flex;
+            gap: 6px;
+            width: 100%;
+        }
+
+        .rotate-btns .mini-btn {
+            padding: 6px;
+            font-size: 14px;
+        }
+    
+        /* Viewer Tool */
+        .vw-files { text-align: left; margin-bottom: 14px; max-height: 130px; overflow-y: auto; }
+        .vw-file { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; margin-bottom: 6px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; font-size: 13px; color: #475569; }
+        .vw-file.cur { border-color: #3b82f6; background: #eff6ff; color: #1e3a8a; }
+        .vw-file span { flex: 1; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .vw-file button { border: none; background: #fee2e2; color: #b91c1c; border-radius: 8px; padding: 4px 9px; cursor: pointer; font-weight: 700; }
+        .vw-preview { max-height: 320px; overflow: auto; margin-bottom: 8px; background: #f1f5f9; border-radius: 12px; padding: 8px; }
+        .vw-preview canvas { max-width: 100%; box-shadow: 0 2px 8px rgba(0,0,0,0.12); background: #fff; }
+        .rotate-card.removed { opacity: 0.4; border-color: #fca5a5; }
+        .rotate-card.removed .rotate-thumb { filter: grayscale(1); }
+        .rotate-card label { font-size: 12px; color: #b91c1c; cursor: pointer; display: flex; gap: 6px; align-items: center; }
+    
+        /* ---- Design 2: Launcher cards ---- */
+        .tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            background: transparent;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+
+        .tab-btn {
+            flex: none;
+            padding: 18px 10px;
+            background: #f8fbff;
+            border: 1px solid #dbeafe;
+            border-radius: 18px;
+            color: #1e3a8a;
+            font-size: 14px;
+            font-weight: 700;
+            white-space: normal;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-3px);
+            background: #ffffff;
+            box-shadow: 0 8px 18px rgba(59, 130, 246, 0.18);
+        }
+
+        .tab-btn .ico {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        .tab-btn .desc {
+            display: block;
+            margin-top: 3px;
+            font-size: 11px;
+            font-weight: 400;
+            color: #94a3b8;
+        }
+
+        .tabs .tab-btn:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
+        .back-btn {
+            display: none;
+            margin-bottom: 18px;
+            padding: 8px 16px;
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+            background: #f8fbff;
+            color: #3b82f6;
+            font-weight: 600;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            background: #dbeafe;
+        }
+
+        .box.in-tool .tabs,
+        .box.in-tool .launcher-head {
+            display: none;
+        }
+
+        .box.in-tool .back-btn {
+            display: inline-block;
+        }
+
+        .launcher-head {
+            margin-bottom: 18px;
+        }
+
+        /* Editor Tool */
+        .mini-btn.active { background: #3b82f6; color: #fff; border-color: #3b82f6; }
+        .ed-tools { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+        .ed-tools .mini-btn { flex: 1 1 30%; padding: 8px 4px; font-size: 12px; }
+        .ed-opts { display: flex; gap: 8px; margin-bottom: 8px; }
+        .ed-opts input[type="text"] { flex: 1; padding: 10px 12px; border: 1px solid #bfdbfe; border-radius: 12px; font-size: 13px; background: #f8fbff; color: #1e3a8a; min-width: 0; }
+        .ed-opts input[type="color"] { width: 46px; height: 40px; border: 1px solid #bfdbfe; border-radius: 12px; background: #f8fbff; padding: 3px; cursor: pointer; margin: 0; }
+        .ed-size { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #64748b; margin-bottom: 6px; }
+        .ed-size input { flex: 1; accent-color: #3b82f6; }
+        .ed-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: #475569; }
+        .ed-nav .mini-btn { flex: none; padding: 8px 16px; }
+        .ed-scroll { max-height: 75vh; overflow: auto; margin: 10px 0 16px; padding: 8px; background: #e2e8f0; border-radius: 10px; }
+        .ed-wrap { position: relative; margin: 0 auto; background: #fff; line-height: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
+        .ed-zoom { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 10px 0 0; font-size: 13px; color: #475569; }
+        .ed-zoom .mini-btn { flex: none; padding: 6px 14px; font-size: 15px; }
+        .ed-zoom span { min-width: 48px; text-align: center; font-weight: 600; }
+        .box { transition: max-width 0.3s ease; }
+        .box.wide { max-width: min(980px, 96vw); }
+        .ed-wrap canvas { display: block; width: 100%; height: auto; }
+        #edOv { position: absolute; left: 0; top: 0; touch-action: none; cursor: crosshair; }
+
+        /* ================= Design 3: Corporate ================= */
+        :root { --navy: #0b1f3a; --accent: #2563eb; --ink: #0f172a; --muted: #64748b; --line: #e2e8f0; }
+        body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; background: #eef1f5; align-items: flex-start; padding: 64px 20px 32px; color: var(--ink); }
+        #bg-video { display: none; }
+        .home-btn { top: 16px; left: 20px; padding: 8px 14px; border-radius: 8px; background: #ffffff; color: var(--navy); border: 1px solid var(--line); backdrop-filter: none; letter-spacing: 0; font-size: 13px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+        .home-btn:hover { background: #f1f5f9; transform: none; }
+
+        .box, .box.wide { display: grid; grid-template-columns: 250px minmax(0, 1fr); max-width: 1060px; padding: 0; border-radius: 12px; overflow: hidden; text-align: left; align-items: stretch; background: #fff; border: 1px solid var(--line); box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 14px 34px rgba(15, 23, 42, 0.08); }
+        .tabs { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 2px; background: var(--navy); padding: 22px 14px; margin: 0; border-radius: 0; }
+        .brand { display: flex; align-items: center; gap: 12px; padding: 4px 10px 22px; margin-bottom: 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .brand-mark { width: 38px; height: 38px; border-radius: 8px; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; letter-spacing: 0.5px; }
+        .brand b { display: block; color: #fff; font-size: 15px; font-weight: 600; }
+        .brand small { color: #8fa3c0; font-size: 11.5px; }
+        .nav-label { font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #7389ab; padding: 16px 14px 6px; font-weight: 600; }
+        .tab-btn { display: flex; align-items: center; gap: 12px; width: 100%; flex: none; padding: 11px 14px; background: transparent; border: 0; border-left: 3px solid transparent; border-radius: 6px; color: #b6c4d8; font-size: 14px; font-weight: 500; text-align: left; box-shadow: none; transform: none; white-space: nowrap; }
+        .tab-btn:hover { background: rgba(255, 255, 255, 0.07); color: #fff; transform: none; box-shadow: none; }
+        .tab-btn.active { background: rgba(255, 255, 255, 0.12); color: #fff; border-left-color: #60a5fa; box-shadow: none; }
+        .tab-btn svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+        .content { padding: 36px 40px 30px; min-width: 0; }
+        h3 { color: var(--ink); font-size: 1.5rem; font-weight: 700; margin-bottom: 4px; }
+        .tool-section > h3 + .sub-text { color: var(--muted); font-size: 14px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+        input[type="file"] { border: 1.5px dashed #cbd5e1; border-radius: 10px; background: #f8fafc; color: var(--ink); padding: 20px; }
+        input[type="file"]:hover { border-color: var(--accent); background: #f1f5ff; }
+        input[type="file"]::file-selector-button { background: var(--navy); color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; margin-right: 14px; cursor: pointer; font-weight: 600; }
+        input[type="radio"], input[type="range"] { accent-color: var(--accent); }
+        .mode-container { background: #f8fafc; border: 1px solid var(--line); border-radius: 10px; }
+        .mode-container label { color: #334155; }
+        .main-btn { background-color: var(--navy); border-radius: 8px; box-shadow: none; font-weight: 600; font-size: 14px; padding: 14px; }
+        .main-btn:hover { background-color: #17305a; transform: none; box-shadow: 0 4px 12px rgba(11, 31, 58, 0.25); }
+        #vwSaveAll { background-color: var(--accent) !important; }
+        .mini-btn { border: 1px solid #cbd5e1; background: #fff; color: var(--ink); border-radius: 8px; font-weight: 600; }
+        .mini-btn:hover { background: #f1f5f9; }
+        .mini-btn.active { background: var(--navy); border-color: var(--navy); color: #fff; }
+        .progress-bg { border-radius: 4px; height: 6px; }
+        .progress-fill { background: var(--accent); }
+        #status-text { color: var(--muted); }
+        .reset-link { color: var(--muted); font-size: 13px; margin-top: 22px; }
+        .rotate-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); max-height: 440px; background: #f8fafc; border-color: var(--line); border-radius: 10px; }
+        .rotate-card { border-radius: 8px; }
+        .vw-file.cur { border-color: var(--accent); background: #eff4ff; color: var(--navy); }
+        .vw-file { border-radius: 8px; }
+        .ed-scroll { max-height: 78vh; border-radius: 10px; }
+
+        @media (max-width: 820px) {
+            body { padding: 60px 10px 20px; }
+            .box, .box.wide { grid-template-columns: 1fr; }
+            .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 14px; }
+            .brand { grid-column: 1 / -1; padding-bottom: 14px; }
+            .nav-label { display: none; }
+            .tab-btn { padding: 10px; border-left: 0; border-bottom: 3px solid transparent; }
+            .tab-btn.active { border-bottom-color: #60a5fa; }
+            .content { padding: 24px 18px; }
+        }
+
+        /* ================= MSC branding ================= */
+        :root { --navy: #000033; --accent: #2b4fd0; }
+        body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 240px; background: linear-gradient(120deg, #000033 0%, #0a1654 60%, #12236e 100%); z-index: -1; }
+        body { padding-top: 76px; }
+        .home-btn { top: 16px; left: 24px; background: rgba(255, 255, 255, 0.08); color: #fff; border: 1px solid rgba(255, 255, 255, 0.22); box-shadow: none; }
+        .home-btn:hover { background: rgba(255, 255, 255, 0.16); }
+        .topbar { position: fixed; top: 0; right: 28px; height: 64px; display: flex; align-items: center; gap: 14px; color: #c9d3f2; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; z-index: 5; }
+        .topbar i { width: 1px; height: 16px; background: rgba(255, 255, 255, 0.3); }
+        .topbar b { color: #fff; font-weight: 600; }
+
+        .box, .box.wide { box-shadow: 0 2px 6px rgba(0, 0, 51, 0.12), 0 24px 50px rgba(0, 0, 51, 0.22); border-color: rgba(0, 0, 51, 0.08); }
+        .tabs { background: linear-gradient(180deg, #000033 0%, #07104a 100%); padding-top: 28px; }
+        .brand { flex-direction: column; text-align: center; gap: 14px; padding: 4px 6px 24px; margin-bottom: 10px; }
+        .brand-logo { width: 96px; height: 96px; display: block; }
+        .brand-text b { display: block; color: #fff; font-size: 14px; font-weight: 600; line-height: 1.35; letter-spacing: 0.01em; }
+        .brand-text small { display: block; margin-top: 5px; color: #8fa0d0; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+        .nav-label { color: #7e8fc4; }
+        .tab-btn { color: #bcc7ea; }
+        .tab-btn.active { background: rgba(255, 255, 255, 0.11); border-left-color: #8fb0ff; }
+        .main-btn:hover { background-color: #0d1a66; }
+
+        .tool-section > h3::before { content: "Document Tool"; display: block; margin-bottom: 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+        .tool-section > h3 { font-size: 1.7rem; letter-spacing: -0.01em; color: #000033; }
+        .content { display: flex; flex-direction: column; min-height: 560px; }
+        .content > .tool-section { flex: 1; }
+        .page-footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12px; color: #8a97ad; }
+        .page-footer b { color: #475569; font-weight: 600; }
+
+        @media (max-width: 820px) {
+            body::before { height: 170px; }
+            body { padding-top: 66px; }
+            .topbar { display: none; }
+            .brand-logo { width: 72px; height: 72px; }
+            .content { min-height: 0; }
+        }
+
+        /* Merge list */
+        .merge-hint { font-size: 12.5px; color: #64748b; margin: 10px 0 14px; text-align: left; }
+        .merge-list { margin-bottom: 10px; text-align: left; }
+        .merge-row { display: flex; align-items: center; gap: 10px; padding: 9px 12px; margin-bottom: 6px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 13px; color: #334155; }
+        .merge-row .no { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #e2e8f0; color: #475569; font-weight: 700; font-size: 11px; display: flex; align-items: center; justify-content: center; }
+        .merge-row .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .merge-row .sz { flex: none; color: #94a3b8; font-size: 11.5px; }
+        .merge-row button { flex: none; width: 28px; height: 28px; padding: 0; border: 1px solid #cbd5e1; background: #fff; color: #475569; border-radius: 6px; cursor: pointer; font-size: 11px; font-weight: 700; }
+        .merge-row button:hover:not(:disabled) { background: #f1f5f9; }
+        .merge-row button:disabled { opacity: 0.35; cursor: default; }
+        .merge-row button.rm { color: #b91c1c; border-color: #fecaca; }
+        .merge-tools { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; font-size: 12.5px; color: #64748b; }
+        .merge-tools .mini-btn { flex: none; padding: 7px 14px; font-size: 12px; }
+        #pdf-merger.drag input[type="file"] { border-color: #2563eb; background: #eff4ff; }
+
+        /* ================= Crew Reference (merged) ================= */
+        .tool-section.crew-sec > h3::before { content: "Crew Reference"; }
+        .crew-sec .field { position: relative; }
+        .crew-sec .field > svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--muted); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+        .crew-sec .field input { width: 100%; padding: 12px 42px; border: 1.5px solid #cbd5e1; background: #f8fafc; color: var(--ink); border-radius: 10px; font: inherit; font-size: 14.5px; }
+        .crew-sec .field input::placeholder { color: var(--muted); }
+        .crew-sec .field input:focus { border-color: var(--accent); background: #fff; outline: none; box-shadow: 0 0 0 3px rgba(43, 79, 208, 0.15); }
+        .crew-sec .clear { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); border: 0; background: none; color: var(--muted); width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-size: 20px; line-height: 1; display: none; }
+        .crew-sec .clear:hover { background: #e2e8f0; }
+        .crew-sec .field.has-text .clear { display: block; }
+        .crew-sec .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+        .crew-sec .chips button { border: 1px solid #cbd5e1; background: #fff; color: var(--ink); padding: 4px 12px; border-radius: 99px; cursor: pointer; font: inherit; font-size: 12.5px; }
+        .crew-sec .chips button:hover { background: #eef2ff; }
+        .crew-sec .chips button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 600; }
+        .crew-sec .list { margin-top: 14px; }
+        .crew-sec .list.scroll { max-height: 520px; overflow: auto; padding-right: 4px; }
+        .crew-sec .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+        .crew-sec .row:first-child { border-top: 0; }
+        .crew-sec .name { font-weight: 600; color: var(--ink); }
+        .crew-sec .name mark { background: #dbe4ff; color: inherit; border-radius: 3px; padding: 0 1px; }
+        .crew-sec .meta { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+        .crew-sec .meta span { margin-right: 14px; }
+        .crew-sec .meta b { color: var(--ink); font-weight: 600; }
+        .crew-sec .chip { flex: none; font-size: 12.5px; font-weight: 600; padding: 5px 10px; border-radius: 8px; white-space: nowrap; }
+        .crew-sec .t-n { background: #e8edf2; color: #5a6878; }
+        .crew-sec .t-ok { background: #e1f2e8; color: #17683d; }
+        .crew-sec .t-warn { background: #fbeed3; color: #85560a; }
+        .crew-sec .t-info { background: #e3ecf8; color: #27579f; }
+        .crew-sec .t-vio { background: #ece7f7; color: #58409a; }
+        .crew-sec .empty { color: var(--muted); font-size: 13.5px; padding: 12px 0 2px; }
+        .crew-sec .count { color: var(--muted); font-size: 12.5px; margin-top: 10px; }
+        .crew-sec .chev { flex: none; width: 16px; height: 16px; color: var(--muted); transition: transform .15s; }
+        .crew-sec details.row { display: block; padding: 0; }
+        .crew-sec details.row summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; }
+        .crew-sec details.row summary::-webkit-details-marker { display: none; }
+        .crew-sec details.row summary:focus-visible, .crew-sec button:focus-visible, .crew-sec input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+        .crew-sec details.row[open] .chev { transform: rotate(180deg); }
+        .crew-sec .sum-right { display: flex; align-items: center; gap: 10px; }
+        .crew-sec .req { list-style: none; padding: 0 0 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 18px; font-size: 13.5px; }
+        .crew-sec .req li { display: flex; gap: 8px; align-items: baseline; }
+        .crew-sec .req li::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: #c8a24a; transform: translateY(-1px); }
+        .crew-sec .req .cp { color: var(--muted); font-size: 12px; margin-left: 5px; }
+        @media (max-width: 820px) { .crew-sec .req { grid-template-columns: 1fr; } }
+        #w2pRender { position: absolute; left: -10000px; top: 0; width: 602px; background: #fff; color: #000; font: 14.67px/1.45 Calibri, Arial, sans-serif; }
+        #w2pRender p { margin: 0 0 8px; } #w2pRender h1 { font-size: 26px; margin: 0 0 10px; } #w2pRender h2 { font-size: 21px; margin: 12px 0 8px; } #w2pRender h3 { font-size: 17px; margin: 10px 0 6px; }
+        #w2pRender table { border-collapse: collapse; width: 100%; margin-bottom: 10px; } #w2pRender td, #w2pRender th { border: 1px solid #888; padding: 3px 6px; vertical-align: top; }
+        #w2pRender img { max-width: 100%; } #w2pRender ul, #w2pRender ol { margin: 0 0 8px; padding-left: 28px; }
+    </style>
+</head>
+
+<body>
+
+    <button class="home-btn" onclick="goHome()">
+        &#8592; Home
+    </button>
+
+    <video id="bg-video" autoplay muted loop playsinline>
+        <source src="space.mp" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <div class="topbar"><b>MSC Crewing Services Philippines</b><i></i><span>Crew Reference &amp; Document Tools</span></div>
+
+    <div class="box">
+        
+        
+        <div class="tabs">
+            <div class="brand"><img class="brand-logo" alt="MSC" src="data:image/png;base64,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"><div class="brand-text"><b>MSC Crewing Services Philippines</b><small>PDF Suite</small></div></div>
+            <div class="nav-label">Crew Reference</div>
+            <button class="tab-btn active" onclick="switchTab(event, 'crew-ports')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Port visa</button>
+            <button class="tab-btn" onclick="switchTab(event, 'crew-vessels')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l2 3h14l2-3z"/><path d="M12 3v10M12 5l6 6h-6"/></svg>Panama vessel</button>
+            <button class="tab-btn" onclick="switchTab(event, 'crew-dept')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 11l2 2 4-4"/></svg>Crew department</button>
+            <div class="nav-label">Create &amp; Convert</div>
+            <button class="tab-btn" onclick="switchTab(event, 'img-to-pdf')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>IMG to PDF</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-to-img')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 18h4"/></svg>PDF to IMG</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-to-word')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13l1.5 5 1.5-4 1.5 4 1.5-5"/></svg>PDF to Word</button>
+            <button class="tab-btn" onclick="switchTab(event, 'word-to-pdf')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h4"/></svg>Word to PDF</button>
+            <div class="nav-label">Organize</div>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-merger')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>Merge</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-splitter')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg>Splitter</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-rotate')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2v6h-6"/><path d="M21 13a9 9 0 1 1-3-7.7L21 8"/></svg>Rotate</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-viewer')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Viewer</button>
+            <div class="nav-label">Optimize &amp; Edit</div>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-compress')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"/></svg>Compress</button>
+            <button class="tab-btn" onclick="switchTab(event, 'pdf-editor')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Editor</button>
+        </div>
+
+        <main class="content">
+        <div id="progress-container">
+            <div class="progress-bg">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+            <span id="status-text">Ready...</span>
+        </div>
+
+
+        <div id="crew-ports" class="tool-section crew-sec active">
+            <h3>Port Visa</h3>
+            <span class="sub-text">Find the visa a port requires and what to prepare.</span>
+            <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="portSearch" type="search" placeholder="Search a port or visa type, e.g. Schengen" autocomplete="off" aria-label="Search port or visa type"><button class="clear" type="button" aria-label="Clear search">&times;</button></div>
+            <div class="chips" data-fill="portSearch"><span>Try</span><button type="button">Singapore</button><button type="button">Barcelona</button><button type="button">Shanghai</button></div>
+            <div id="portResults" class="list" aria-live="polite"></div>
+        </div>
+
+        <div id="crew-vessels" class="tool-section crew-sec">
+            <h3>Panama Vessel</h3>
+            <span class="sub-text">Check if a vessel needs the Panama form.</span>
+            <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="vesselSearch" type="search" placeholder="Search a vessel, e.g. MSC Divina" autocomplete="off" aria-label="Search vessel name"><button class="clear" type="button" aria-label="Clear search">&times;</button></div>
+            <div class="chips" data-fill="vesselSearch"><span>Try</span><button type="button">MSC Divina</button><button type="button">MSC Opera</button></div>
+            <div id="vesselResults" class="list" aria-live="polite"></div>
+        </div>
+
+        <div id="crew-dept" class="tool-section crew-sec">
+            <h3>Department &amp; NCIII</h3>
+            <span class="sub-text">Search a position to see its department and whether NCIII is required.</span>
+            <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="departmentSearch" type="search" placeholder="Search a position or department, e.g. Commis I" autocomplete="off" aria-label="Search position or department"><button class="clear" type="button" aria-label="Clear search">&times;</button></div>
+            <div class="chips" data-fill="departmentSearch"><span>Try</span><button type="button">Commis I</button><button type="button">Galley</button><button type="button">Sushi</button><button type="button">YC</button></div>
+            <div class="chips" id="ncFilter"><span>Show</span><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="req" aria-pressed="false">NCIII required</button><button type="button" data-f="no" aria-pressed="false">Not required</button></div>
+            <div id="departmentResults" class="list scroll" aria-live="polite"></div>
+        </div>
+
+        <div id="img-to-pdf" class="tool-section">
+            <h3>Image to PDF</h3>
+            <span class="sub-text">Optimized for 150-180 DPI (Low File Size)</span>
+            <input type="file" id="images" accept="image/*" multiple>
+            <div class="mode-container">
+                <label><input type="radio" name="mode" value="individual" checked> Individual PDFs</label>
+                <label><input type="radio" name="mode" value="merge"> Merge all Images to one PDF</label>
+            </div>
+            <button class="main-btn" id="convertBtn" onclick="convert()">Convert Images</button>
+        </div>
+
+        <div id="pdf-merger" class="tool-section">
+            <h3>PDF Merge</h3>
+            <span class="sub-text">Combine PDF files into one. Add them from any folder, one at a time or many at once</span>
+            <input type="file" id="pdfs" accept="application/pdf" multiple onchange="mergeAdd()">
+            <div class="merge-hint" id="mergeMsg">Tip: click "Choose Files" again to add more PDFs from a different folder, or drag files here.</div>
+            <button type="button" class="mini-btn" id="mergeRestore" style="display:none;flex:none;padding:8px 14px;font-size:12px;margin-bottom:12px;" onclick="mergeRestore()">Restore last list</button>
+            <div id="mergeList" class="merge-list"></div>
+            <div id="mergeTools" class="merge-tools" style="display:none;">
+                <span id="mergeCount"></span>
+                <button type="button" class="mini-btn" onclick="mergeClear()">Clear list</button>
+            </div>
+            <button class="main-btn" id="mergeBtn" onclick="mergePDFs()">Merge All PDFs</button>
+        </div>
+
+        <div id="pdf-splitter" class="tool-section">
+            <h3>PDF Splitter</h3>
+            <span class="sub-text">Extract every page into individual PDFs</span>
+            <input type="file" id="splitInput" accept="application/pdf">
+            <button class="main-btn" id="splitBtn" onclick="splitPDF()">Extract All Pages</button>
+        </div>
+
+        <div id="pdf-compress" class="tool-section">
+            <h3>PDF Compress</h3>
+            <span class="sub-text">Reduce the file size of your PDF</span>
+            <input type="file" id="compressInput" accept="application/pdf">
+            <div class="mode-container">
+                <label><input type="radio" name="cmode" value="low"> Light (best quality, bigger file)</label>
+                <label><input type="radio" name="cmode" value="medium" checked> Balanced (recommended)</label>
+                <label><input type="radio" name="cmode" value="high"> Maximum (smallest file)</label>
+            </div>
+            <button class="main-btn" id="compressBtn" onclick="compressPDF()">Compress PDF</button>
+        </div>
+
+        <div id="pdf-rotate" class="tool-section">
+            <h3>PDF Rotate</h3>
+            <span class="sub-text">Preview and rotate pages before saving</span>
+            <input type="file" id="rotateInput" accept="application/pdf" onchange="loadRotatePreview()">
+            <div id="rotate-controls" style="display:none;">
+                <div class="rotate-all-row">
+                    <button type="button" class="mini-btn" onclick="rotateAll(-90)">&#8634; All Left</button>
+                    <button type="button" class="mini-btn" onclick="rotateAll(90)">All Right &#8635;</button>
+                </div>
+                <div id="rotate-grid" class="rotate-grid"></div>
+            </div>
+            <button class="main-btn" id="rotateBtn" onclick="saveRotatedPDF()">Download Rotated PDF</button>
+        </div>
+        <div id="pdf-viewer" class="tool-section">
+            <h3>PDF Viewer & Remover</h3>
+            <span class="sub-text">View files, then choose files or pages to remove</span>
+            <input type="file" id="vwInput" accept="application/pdf" multiple onchange="vwLoad()">
+            <div id="vwFiles" class="vw-files"></div>
+            <div id="vwWork" style="display:none;">
+                <div class="vw-preview"><canvas id="vwPreview"></canvas></div>
+                <span class="sub-text" style="margin-bottom:8px;">Tap a page to enlarge. Tick the box to remove it.</span>
+                <div class="rotate-all-row">
+                    <button type="button" class="mini-btn" onclick="vwSelectAll(true)">Select All</button>
+                    <button type="button" class="mini-btn" onclick="vwSelectAll(false)">Clear Selection</button>
+                </div>
+                <div id="vwGrid" class="rotate-grid"></div>
+                <button class="main-btn" id="vwSaveOne" onclick="vwDownload(false)">Download This File (edited)</button>
+                <button class="main-btn" id="vwSaveAll" style="margin-top:10px;background-color:#1e3a8a;" onclick="vwDownload(true)">Download All Files (merged)</button>
+            </div>
+        </div>
+        <div id="pdf-to-img" class="tool-section">
+            <h3>PDF to Image</h3>
+            <span class="sub-text">Turn every PDF page into a PNG or JPG</span>
+            <input type="file" id="p2iInput" accept="application/pdf">
+            <div class="mode-container">
+                <label><input type="radio" name="imgfmt" value="png" checked> PNG (sharp, bigger file)</label>
+                <label><input type="radio" name="imgfmt" value="jpg"> JPG (smaller file)</label>
+            </div>
+            <div class="mode-container">
+                <label><input type="radio" name="imgq" value="standard" checked> Standard (150 DPI)</label>
+                <label><input type="radio" name="imgq" value="high"> High (200 DPI)</label>
+                <label><input type="radio" name="imgq" value="max"> Max (300 DPI, slower)</label>
+            </div>
+            <div class="mode-container">
+                <label><input type="radio" name="imgout" value="zip" checked> All pages in one ZIP</label>
+                <label><input type="radio" name="imgout" value="separate"> Separate image files</label>
+            </div>
+            <button class="main-btn" id="p2iBtn" onclick="pdfToImg()">Convert to Images</button>
+        </div>
+        <div id="pdf-to-word" class="tool-section">
+            <h3>PDF to Word</h3>
+            <span class="sub-text">Turn a PDF into an editable .docx file</span>
+            <input type="file" id="p2wInput" accept="application/pdf">
+            <div class="mode-container">
+                <label><input type="radio" name="p2wmode" value="text" checked> Editable text, same layout (scans &amp; screenshots use OCR)</label>
+                <label><input type="radio" name="p2wmode" value="image"> Exact look (each page as a picture, for scans)</label>
+            </div>
+            <div class="merge-hint">Text, boxes and gray bands are placed where they are on the page, inside editable text boxes. Scanned or screenshot pages are read with OCR (first use needs internet; slower), so please check names and numbers after converting. Photos, logos and check marks are not copied.</div>
+            <button class="main-btn" id="p2wBtn" onclick="pdfToWord()">Convert to Word</button>
+        </div>
+
+        <div id="word-to-pdf" class="tool-section">
+            <h3>Word to PDF</h3>
+            <span class="sub-text">Turn Word (.docx) files into PDF. You can pick many files</span>
+            <input type="file" id="w2pInput" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple>
+            <div class="merge-hint">Only .docx is supported (open old .doc files in Word and Save As .docx first). Headers, footers and text boxes are not included.</div>
+            <button class="main-btn" id="w2pBtn" onclick="wordToPdf()">Convert to PDF</button>
+        </div>
+
+        <div id="pdf-editor" class="tool-section">
+            <h3>PDF Editor</h3>
+            <span class="sub-text">Add text, draw, highlight, cover or place an image</span>
+            <input type="file" id="edInput" accept="application/pdf" onchange="edLoad()">
+            <div id="edWork" style="display:none;">
+                <div class="ed-tools">
+                    <button type="button" class="mini-btn" data-tool="text" onclick="edTool('text')">Text</button>
+                    <button type="button" class="mini-btn" data-tool="draw" onclick="edTool('draw')">Draw</button>
+                    <button type="button" class="mini-btn" data-tool="hl" onclick="edTool('hl')">Highlight</button>
+                    <button type="button" class="mini-btn" data-tool="wo" onclick="edTool('wo')">Whiteout</button>
+                    <button type="button" class="mini-btn" data-tool="img" onclick="edTool('img')">Image</button>
+                    <button type="button" class="mini-btn" data-tool="pan" onclick="edTool('pan')">Move</button>
+                    <button type="button" class="mini-btn" onclick="edUndo()">&#8617; Undo</button>
+                </div>
+                <div class="ed-opts">
+                    <input type="text" id="edText" placeholder="Text to add, then tap the page">
+                    <input type="color" id="edColor" value="#1e3a8a" title="Color">
+                </div>
+                <label class="ed-size">Size <input type="range" id="edSize" min="1" max="10" value="4"></label>
+                <span class="sub-text" id="edHint" style="margin-bottom:8px;"></span>
+                <div class="ed-nav">
+                    <button type="button" class="mini-btn" onclick="edNav(-1)">&#9664;</button>
+                    <span id="edPageLbl">Page 1</span>
+                    <button type="button" class="mini-btn" onclick="edNav(1)">&#9654;</button>
+                </div>
+                <div class="ed-zoom">
+                    <button type="button" class="mini-btn" onclick="edZoomBy(-0.25)">&#8722;</button>
+                    <span id="edZoomLbl">100%</span>
+                    <button type="button" class="mini-btn" onclick="edZoomBy(0.25)">+</button>
+                    <button type="button" class="mini-btn" onclick="edZoomBy(0)">Fit</button>
+                </div>
+                <div class="ed-scroll" id="edScroll"><div class="ed-wrap" id="edWrap"><canvas id="edBg"></canvas><canvas id="edOv"></canvas></div></div>
+                <button class="main-btn" id="edSave" onclick="edSave()">Download Edited PDF</button>
+            </div>
+            <input type="file" id="edImgInput" accept="image/png,image/jpeg" style="display:none;" onchange="edImgPicked()">
+        </div>
+        <button class="reset-link" onclick="resetAll()">Clear & Reset Tool</button>
+            <div class="page-footer">
+                <span><b>MSC Crewing Services Philippines</b> &middot; Internal Document Tools</span>
+                <span>Files are processed in your browser</span>
+            </div>
+        </main>
+    </div>
+
+    <div id="w2pRender"></div>
+
+    <script>
+        // --- HOME BTN ---
+        function goHome() {
+
+            window.location.href =
+                "../clockForm/display.html";
+        }
+
+        // --- CONFIGURATION ---
+        const TARGET_WIDTH = 2300;
+        const JPEG_QUALITY = 0.6;
+
+        // --- UI LOGIC ---
+        function switchTab(evt, tabId) {
+            document.querySelectorAll('.tool-section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+            resetAll();
+        }
+
+        function goLauncher() {
+            document.querySelectorAll('.tool-section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelector('.box').classList.remove('in-tool', 'wide');
+            resetAll();
+        }
+        function updateProgress(current, total, message) {
+            const container = document.getElementById("progress-container");
+            const bar = document.getElementById("progress-bar");
+            const text = document.getElementById("status-text");
+            container.style.display = "block";
+            const percent = Math.round((current / total) * 100);
+            bar.style.width = percent + "%";
+            text.innerText = message;
+        }
+
+        function finish(msg = "Success!") {
+            document.querySelectorAll('.main-btn').forEach(b => b.disabled = false);
+            document.getElementById("status-text").innerText = msg;
+            setTimeout(() => { document.getElementById("progress-container").style.display = 'none'; }, 8000);
+        }
+
+        // --- TOOL 1: IMAGE TO PDF ---
+        function convert() {
+            const files = document.getElementById("images").files;
+            if (!files.length) return alert("Select images!");
+            const mode = document.querySelector('input[name="mode"]:checked').value;
+            const { jsPDF } = window.jspdf;
+            document.getElementById("convertBtn").disabled = true;
+
+            if (mode === "merge") {
+                let pdf; let index = 0;
+                const next = () => {
+                    if (index >= files.length) { pdf.save("converted-merged.pdf"); finish("Merged PDF Saved!"); return; }
+                    updateProgress(index + 1, files.length, `Processing Image ${index + 1}...`);
+                    processImage(files[index], img => {
+                        const orient = img.width > img.height ? "l" : "p";
+                        if (!pdf) pdf = new jsPDF({ orientation: orient, unit: "mm", format: "a4" });
+                        else pdf.addPage("a4", orient);
+                        pdf.addImage(img, "JPEG", 0, 0, pdf.internal.pageSize.getWidth(), pdf.internal.pageSize.getHeight(), undefined, "FAST");
+                        index++; setTimeout(next, 50);
+                    });
+                };
+                next();
+            } else {
+                let done = 0;
+                [...files].forEach(file => {
+                    processImage(file, img => {
+                        const orient = img.width > img.height ? "l" : "p";
+                        const pdf = new jsPDF({ orientation: orient, unit: "mm", format: "a4" });
+                        pdf.addImage(img, "JPEG", 0, 0, pdf.internal.pageSize.getWidth(), pdf.internal.pageSize.getHeight(), undefined, "FAST");
+                        pdf.save(file.name.replace(/\.[^/.]+$/, "") + ".pdf");
+                        done++; updateProgress(done, files.length, `Saved ${done} of ${files.length}`);
+                        if (done === files.length) finish("All PDFs Saved!");
+                    });
+                });
+            }
+        }
+
+        function processImage(file, callback) {
+            const r = new FileReader();
+            r.onload = e => {
+                const img = new Image();
+                img.onload = () => {
+                    const canvas = document.createElement("canvas");
+                    const scale = TARGET_WIDTH / img.width;
+                    canvas.width = TARGET_WIDTH; canvas.height = img.height * scale;
+                    const ctx = canvas.getContext("2d");
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    const comp = new Image();
+                    comp.onload = () => callback(comp);
+                    comp.src = canvas.toDataURL("image/jpeg", JPEG_QUALITY);
+                };
+                img.src = e.target.result;
+            };
+            r.readAsDataURL(file);
+        }
+
+        // --- TOOL 2: PDF MERGER ---
+        async function mergePDFs() {
+            if (mergeFiles.length < 2) return alert('Add at least 2 PDF files to merge.');
+            document.getElementById('mergeBtn').disabled = true;
+            try {
+                const mergedPdf = await PDFLib.PDFDocument.create();
+                for (let i = 0; i < mergeFiles.length; i++) {
+                    updateProgress(i + 1, mergeFiles.length, `Merging ${i + 1} of ${mergeFiles.length}...`);
+                    try {
+                        const pdf = await PDFLib.PDFDocument.load(await mergeFiles[i].arrayBuffer());
+                        const pages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
+                        pages.forEach(p => mergedPdf.addPage(p));
+                    } catch (err) { throw new Error(`Could not read "${mergeFiles[i].name}": ${err.message}`); }
+                }
+                const bytes = await mergedPdf.save();
+                downloadFile(bytes, "merged_document.pdf");
+                mergeLast = mergeFiles; mergeFiles = [];
+                document.getElementById('mergeMsg').textContent = 'Merged! The list is cleared and ready for your next files.';
+                mergeRender();
+                finish("Merge Complete!");
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // Merge list: files can be added from any folder, one batch at a time
+        let mergeFiles = [], mergeLast = [];
+
+        function mergeAddFiles(list) {
+            let added = 0, dup = 0, bad = 0;
+            Array.from(list).forEach(f => {
+                if (!/\.pdf$/i.test(f.name) && f.type !== 'application/pdf') { bad++; return; }
+                if (mergeFiles.some(m => m.name === f.name && m.size === f.size && m.lastModified === f.lastModified)) { dup++; return; }
+                mergeFiles.push(f); added++;
+            });
+            if (added) mergeLast = [];
+            const parts = [];
+            if (added) parts.push(`${added} file${added > 1 ? 's' : ''} added`);
+            if (dup) parts.push(`${dup} already in the list`);
+            if (bad) parts.push(`${bad} skipped (not a PDF)`);
+            if (parts.length) document.getElementById('mergeMsg').textContent = parts.join(' · ') + '. You can add more from another folder.';
+            mergeRender();
+        }
+
+        function mergeAdd() {
+            const input = document.getElementById('pdfs');
+            const picked = Array.from(input.files);
+            input.value = '';
+            mergeAddFiles(picked);
+        }
+
+        function mergeMove(i, d) {
+            const j = i + d;
+            if (j < 0 || j >= mergeFiles.length) return;
+            [mergeFiles[i], mergeFiles[j]] = [mergeFiles[j], mergeFiles[i]];
+            mergeRender();
+        }
+
+        function mergeRemove(i) { mergeFiles.splice(i, 1); mergeRender(); }
+
+        function mergeClear() {
+            mergeFiles = []; mergeLast = [];
+            document.getElementById('mergeMsg').textContent = 'List cleared. Add PDF files to start again.';
+            mergeRender();
+        }
+
+        function mergeRestore() {
+            mergeFiles = mergeLast; mergeLast = [];
+            document.getElementById('mergeMsg').textContent = 'Last list restored.';
+            mergeRender();
+        }
+
+        function mergeRender() {
+            const box = document.getElementById('mergeList');
+            box.innerHTML = '';
+            const fmt = n => n >= 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
+            mergeFiles.forEach((f, i) => {
+                const row = document.createElement('div');
+                row.className = 'merge-row';
+                const no = document.createElement('span'); no.className = 'no'; no.textContent = i + 1;
+                const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = f.name; nm.title = f.name;
+                const sz = document.createElement('span'); sz.className = 'sz'; sz.textContent = fmt(f.size);
+                const mk = (txt, title, fn, dis, cls) => {
+                    const b = document.createElement('button');
+                    b.type = 'button'; b.textContent = txt; b.title = title; b.disabled = !!dis;
+                    if (cls) b.className = cls;
+                    b.onclick = fn; return b;
+                };
+                row.append(no, nm, sz,
+                    mk('\u25B2', 'Move up', () => mergeMove(i, -1), i === 0),
+                    mk('\u25BC', 'Move down', () => mergeMove(i, 1), i === mergeFiles.length - 1),
+                    mk('\u2715', 'Remove', () => mergeRemove(i), false, 'rm'));
+                box.appendChild(row);
+            });
+            document.getElementById('mergeRestore').style.display = (!mergeFiles.length && mergeLast.length) ? 'inline-block' : 'none';
+            document.getElementById('mergeTools').style.display = mergeFiles.length ? 'flex' : 'none';
+            document.getElementById('mergeCount').textContent = `${mergeFiles.length} file${mergeFiles.length === 1 ? '' : 's'} · merged in this order`;
+            document.getElementById('mergeBtn').textContent = mergeFiles.length > 1 ? `Merge ${mergeFiles.length} PDFs` : 'Merge All PDFs';
+        }
+
+        (function () {
+            const sec = document.getElementById('pdf-merger');
+            sec.addEventListener('dragover', e => { e.preventDefault(); sec.classList.add('drag'); });
+            sec.addEventListener('dragleave', e => { if (!sec.contains(e.relatedTarget)) sec.classList.remove('drag'); });
+            sec.addEventListener('drop', e => { e.preventDefault(); sec.classList.remove('drag'); mergeAddFiles(e.dataTransfer.files); });
+        })();
+
+        // --- TOOL 3: PDF SPLITTER ---
+        async function splitPDF() {
+            const file = document.getElementById('splitInput').files[0];
+            if (!file) return alert("Select a PDF first!");
+            document.getElementById('splitBtn').disabled = true;
+            try {
+                const mainPdf = await PDFLib.PDFDocument.load(await file.arrayBuffer());
+                const total = mainPdf.getPageCount();
+                for (let i = 0; i < total; i++) {
+                    const newPdf = await PDFLib.PDFDocument.create();
+                    const [page] = await newPdf.copyPages(mainPdf, [i]);
+                    newPdf.addPage(page);
+                    downloadFile(await newPdf.save(), `${file.name.replace('.pdf', '')}_Page_${i + 1}.pdf`);
+                    updateProgress(i + 1, total, `Extracted page ${i + 1} of ${total}`);
+                }
+                finish("Extraction Complete!");
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- TOOL 4: PDF COMPRESS ---
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+        const COMPRESS_LEVELS = {
+            low:    { dpi: 150, quality: 0.75 },
+            medium: { dpi: 120, quality: 0.60 },
+            high:   { dpi: 90,  quality: 0.45 }
+        };
+
+        function formatSize(bytes) {
+            if (bytes >= 1048576) return (bytes / 1048576).toFixed(2) + " MB";
+            return (bytes / 1024).toFixed(1) + " KB";
+        }
+
+        async function compressPDF() {
+            const file = document.getElementById('compressInput').files[0];
+            if (!file) return alert("Select a PDF first!");
+            const level = COMPRESS_LEVELS[document.querySelector('input[name="cmode"]:checked').value];
+            document.getElementById('compressBtn').disabled = true;
+            try {
+                const { jsPDF } = window.jspdf;
+                const pdf = await pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
+                const total = pdf.numPages;
+                let out = null;
+
+                for (let i = 1; i <= total; i++) {
+                    updateProgress(i, total, `Compressing page ${i} of ${total}...`);
+                    const page = await pdf.getPage(i);
+                    const base = page.getViewport({ scale: 1 });          // page size in points
+                    const viewport = page.getViewport({ scale: level.dpi / 72 });
+
+                    const canvas = document.createElement("canvas");
+                    canvas.width = Math.floor(viewport.width);
+                    canvas.height = Math.floor(viewport.height);
+                    const ctx = canvas.getContext("2d");
+                    ctx.fillStyle = "#ffffff";
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+                    await page.render({ canvasContext: ctx, viewport }).promise;
+
+                    const imgData = canvas.toDataURL("image/jpeg", level.quality);
+                    const orient = base.width > base.height ? "l" : "p";
+                    if (!out) out = new jsPDF({ orientation: orient, unit: "pt", format: [base.width, base.height], compress: true });
+                    else out.addPage([base.width, base.height], orient);
+                    out.addImage(imgData, "JPEG", 0, 0, base.width, base.height, undefined, "FAST");
+
+                    canvas.width = canvas.height = 0;   // free memory
+                    page.cleanup();
+                    await new Promise(r => setTimeout(r, 10));
+                }
+
+                const blob = out.output("blob");
+                if (blob.size >= file.size) {
+                    finish("Already optimized - compressed file would not be smaller.");
+                    return alert("This PDF is already small. The compressed version would be larger, so nothing was downloaded. Try the 'Maximum' option.");
+                }
+                const link = document.createElement('a');
+                link.href = URL.createObjectURL(blob);
+                link.download = file.name.replace(/\.pdf$/i, "") + "_compressed.pdf";
+                link.click();
+                setTimeout(() => URL.revokeObjectURL(link.href), 100);
+
+                const saved = Math.round((1 - blob.size / file.size) * 100);
+                finish(`Done! ${formatSize(file.size)} → ${formatSize(blob.size)} (${saved}% smaller)`);
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- TOOL 5: PDF ROTATE ---
+        let rotateBytes = null;      // original file bytes (for pdf-lib)
+        let rotatePages = [];        // pdf.js page objects (for preview)
+        let rotateExtra = [];        // extra rotation per page (0/90/180/270)
+        let rotateName = "";
+
+        async function loadRotatePreview() {
+            const file = document.getElementById('rotateInput').files[0];
+            const controls = document.getElementById('rotate-controls');
+            const grid = document.getElementById('rotate-grid');
+            grid.innerHTML = "";
+            rotatePages = []; rotateExtra = []; rotateBytes = null;
+            if (!file) { controls.style.display = 'none'; return; }
+            try {
+                rotateName = file.name.replace(/\.pdf$/i, "");
+                rotateBytes = new Uint8Array(await file.arrayBuffer());
+                const pdf = await pdfjsLib.getDocument({ data: rotateBytes.slice() }).promise;
+                controls.style.display = 'block';
+                for (let i = 1; i <= pdf.numPages; i++) {
+                    updateProgress(i, pdf.numPages, `Loading preview ${i} of ${pdf.numPages}...`);
+                    const page = await pdf.getPage(i);
+                    rotatePages.push(page);
+                    rotateExtra.push(0);
+                    const card = document.createElement('div');
+                    card.className = 'rotate-card';
+                    card.innerHTML = `
+                        <div class="rotate-thumb"><canvas id="rot-canvas-${i - 1}"></canvas></div>
+                        <span class="rotate-label" id="rot-label-${i - 1}">Page ${i}</span>
+                        <div class="rotate-btns">
+                            <button type="button" class="mini-btn" onclick="rotatePage(${i - 1}, -90)">&#8634;</button>
+                            <button type="button" class="mini-btn" onclick="rotatePage(${i - 1}, 90)">&#8635;</button>
+                        </div>`;
+                    grid.appendChild(card);
+                    await renderRotateThumb(i - 1);
+                }
+                finish("Preview ready. Rotate pages then download.");
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        async function renderRotateThumb(idx) {
+            const page = rotatePages[idx];
+            const rotation = (page.rotate + rotateExtra[idx]) % 360;
+            const viewport = page.getViewport({ scale: 0.5, rotation });
+            const canvas = document.getElementById('rot-canvas-' + idx);
+            canvas.width = Math.floor(viewport.width);
+            canvas.height = Math.floor(viewport.height);
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            await page.render({ canvasContext: ctx, viewport }).promise;
+            const deg = rotateExtra[idx];
+            document.getElementById('rot-label-' + idx).innerText =
+                `Page ${idx + 1}` + (deg ? ` (${deg}°)` : "");
+        }
+
+        async function rotatePage(idx, deg) {
+            rotateExtra[idx] = (rotateExtra[idx] + deg + 360) % 360;
+            await renderRotateThumb(idx);
+        }
+
+        async function rotateAll(deg) {
+            for (let i = 0; i < rotatePages.length; i++) {
+                rotateExtra[i] = (rotateExtra[i] + deg + 360) % 360;
+                await renderRotateThumb(i);
+            }
+        }
+
+        async function saveRotatedPDF() {
+            if (!rotateBytes) return alert("Select a PDF first!");
+            if (!rotateExtra.some(d => d !== 0)) return alert("Rotate at least one page first!");
+            document.getElementById('rotateBtn').disabled = true;
+            try {
+                const pdf = await PDFLib.PDFDocument.load(rotateBytes.slice());
+                pdf.getPages().forEach((p, i) => {
+                    const current = p.getRotation().angle;
+                    p.setRotation(PDFLib.degrees((current + rotateExtra[i]) % 360));
+                });
+                downloadFile(await pdf.save(), rotateName + "_rotated.pdf");
+                finish("Rotated PDF Saved!");
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- TOOL 6: VIEWER & REMOVER ---
+        let vwFiles = [], vwCur = -1, vwToken = 0;
+
+        async function vwLoad() {
+            const input = document.getElementById('vwInput');
+            for (const f of [...input.files]) {
+                try {
+                    const bytes = new Uint8Array(await f.arrayBuffer());
+                    const doc = await pdfjsLib.getDocument({ data: bytes.slice() }).promise;
+                    vwFiles.push({ name: f.name, bytes, doc, removed: new Set() });
+                } catch (e) { alert(f.name + ": " + e.message); }
+            }
+            input.value = '';
+            if (vwCur < 0 && vwFiles.length) await vwOpen(0); else vwRenderList();
+        }
+
+        function vwRenderList() {
+            const box = document.getElementById('vwFiles');
+            box.innerHTML = '';
+            vwFiles.forEach((f, i) => {
+                const row = document.createElement('div');
+                row.className = 'vw-file' + (i === vwCur ? ' cur' : '');
+                const label = document.createElement('span');
+                const gone = f.removed.size ? `, ${f.removed.size} removed` : '';
+                label.textContent = `${f.name} (${f.doc.numPages} pages${gone})`;
+                label.onclick = () => vwOpen(i);
+                const x = document.createElement('button');
+                x.textContent = '✕';
+                x.title = 'Remove this file';
+                x.onclick = () => vwRemoveFile(i);
+                row.append(label, x);
+                box.appendChild(row);
+            });
+        }
+
+        function vwRemoveFile(i) {
+            vwFiles.splice(i, 1);
+            if (!vwFiles.length) { vwCur = -1; vwToken++; document.getElementById('vwWork').style.display = 'none'; vwRenderList(); return; }
+            vwOpen(Math.min(vwCur > i ? vwCur - 1 : vwCur, vwFiles.length - 1));
+        }
+
+        async function vwOpen(i) {
+            vwCur = i;
+            const token = ++vwToken;
+            const f = vwFiles[i];
+            const grid = document.getElementById('vwGrid');
+            document.getElementById('vwWork').style.display = 'block';
+            grid.innerHTML = '';
+            vwRenderList();
+            for (let n = 1; n <= f.doc.numPages; n++) {
+                if (token !== vwToken) return;
+                const card = document.createElement('div');
+                card.className = 'rotate-card' + (f.removed.has(n - 1) ? ' removed' : '');
+                card.innerHTML = `<div class="rotate-thumb" style="cursor:pointer;"><canvas></canvas></div><span class="rotate-label">Page ${n}</span><label><input type="checkbox" ${f.removed.has(n - 1) ? 'checked' : ''}> Remove</label>`;
+                card.querySelector('.rotate-thumb').onclick = () => vwShow(n);
+                card.querySelector('input').onchange = e => {
+                    if (e.target.checked) f.removed.add(n - 1); else f.removed.delete(n - 1);
+                    card.classList.toggle('removed', e.target.checked);
+                    vwRenderList();
+                };
+                grid.appendChild(card);
+                const page = await f.doc.getPage(n);
+                const vp = page.getViewport({ scale: 0.4 });
+                const c = card.querySelector('canvas');
+                c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+                await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+                if (n === 1) vwShow(1);
+            }
+        }
+
+        async function vwShow(n) {
+            const f = vwFiles[vwCur];
+            if (!f) return;
+            const page = await f.doc.getPage(n);
+            const vp = page.getViewport({ scale: 1.3 });
+            const c = document.getElementById('vwPreview');
+            c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+            const ctx = c.getContext('2d');
+            ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+            await page.render({ canvasContext: ctx, viewport: vp }).promise;
+        }
+
+        function vwSelectAll(flag) {
+            const f = vwFiles[vwCur];
+            if (!f) return;
+            f.removed = new Set(flag ? [...Array(f.doc.numPages).keys()] : []);
+            document.querySelectorAll('#vwGrid .rotate-card').forEach(card => {
+                card.classList.toggle('removed', flag);
+                card.querySelector('input').checked = flag;
+            });
+            vwRenderList();
+        }
+
+        async function vwBuild(files) {
+            const out = await PDFLib.PDFDocument.create();
+            let kept = 0;
+            for (const f of files) {
+                const src = await PDFLib.PDFDocument.load(f.bytes.slice());
+                const idx = src.getPageIndices().filter(i => !f.removed.has(i));
+                if (!idx.length) continue;
+                (await out.copyPages(src, idx)).forEach(p => out.addPage(p));
+                kept += idx.length;
+            }
+            if (!kept) throw new Error("No pages left to save.");
+            return out.save();
+        }
+
+        async function vwDownload(all) {
+            if (!vwFiles.length) return alert("Add a PDF first!");
+            document.getElementById('vwSaveOne').disabled = true;
+            document.getElementById('vwSaveAll').disabled = true;
+            try {
+                const files = all ? vwFiles : [vwFiles[vwCur]];
+                updateProgress(1, 2, "Building PDF...");
+                const bytes = await vwBuild(files);
+                const name = all ? "edited_merged.pdf" : vwFiles[vwCur].name.replace(/\.pdf$/i, "") + "_edited.pdf";
+                downloadFile(bytes, name);
+                finish("Saved " + name);
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- TOOL 7: PDF TO IMAGE ---
+        const IMG_DPI = { standard: 150, high: 200, max: 300 };
+
+        function downloadBlob(blob, name) {
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = name;
+            link.click();
+            setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+        }
+
+        async function pdfToImg() {
+            const file = document.getElementById('p2iInput').files[0];
+            if (!file) return alert("Select a PDF first!");
+            const fmt = document.querySelector('input[name="imgfmt"]:checked').value;
+            const dpi = IMG_DPI[document.querySelector('input[name="imgq"]:checked').value];
+            const asZip = document.querySelector('input[name="imgout"]:checked').value === 'zip';
+            const mime = fmt === 'png' ? 'image/png' : 'image/jpeg';
+            document.getElementById('p2iBtn').disabled = true;
+            try {
+                const pdf = await pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
+                const total = pdf.numPages;
+                const base = file.name.replace(/\.pdf$/i, "");
+                const pad = String(total).length;
+                const zip = asZip ? new JSZip() : null;
+                for (let i = 1; i <= total; i++) {
+                    updateProgress(i, total, `Converting page ${i} of ${total}...`);
+                    const page = await pdf.getPage(i);
+                    const viewport = page.getViewport({ scale: dpi / 72 });
+                    const canvas = document.createElement('canvas');
+                    canvas.width = Math.floor(viewport.width);
+                    canvas.height = Math.floor(viewport.height);
+                    const ctx = canvas.getContext('2d');
+                    ctx.fillStyle = "#ffffff";
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+                    await page.render({ canvasContext: ctx, viewport }).promise;
+                    const blob = await new Promise(r => canvas.toBlob(r, mime, 0.92));
+                    const name = `${base}_page_${String(i).padStart(pad, '0')}.${fmt}`;
+                    if (zip) zip.file(name, blob);
+                    else { downloadBlob(blob, name); await new Promise(r => setTimeout(r, 150)); }
+                    canvas.width = canvas.height = 0;
+                    page.cleanup();
+                }
+                if (zip) {
+                    updateProgress(total, total, "Zipping images...");
+                    downloadBlob(await zip.generateAsync({ type: 'blob' }), base + "_images.zip");
+                }
+                finish(`Done! ${total} image${total > 1 ? 's' : ''} saved.`);
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- TOOL 8: PDF EDITOR ---
+        let edZoom = 1, edBytes = null, edDoc = null, edPage = 0, edAnn = {}, edToolName = 'text', edImg = null, edDrag = null, edName = '', edPtW = 1, edPtH = 1;
+        const ED_HINT = {
+            text: 'Type your text above, then tap where it should go. Size sets the text size.',
+            draw: 'Drag on the page to draw. Size sets the pen width.',
+            hl: 'Drag over an area to highlight it.',
+            wo: 'Drag over an area to cover it in white.',
+            img: 'Tap where the image should go. Size sets its width.',
+            pan: 'Drag to scroll around the page when zoomed in.'
+        };
+        const ED_COLOR = { text: '#1e3a8a', draw: '#ef4444', hl: '#fde047' };
+
+        async function edLoad() {
+            const f = document.getElementById('edInput').files[0];
+            if (!f) { document.getElementById('edWork').style.display = 'none'; return; }
+            try {
+                edBytes = new Uint8Array(await f.arrayBuffer());
+                edDoc = await pdfjsLib.getDocument({ data: edBytes.slice() }).promise;
+                edAnn = {}; edPage = 0; edZoom = 1; edName = f.name.replace(/\.pdf$/i, "");
+                document.getElementById('edWork').style.display = 'block';
+                edTool('text');
+                await edRender();
+            } catch (e) { alert(e.message); }
+        }
+
+        async function edRender() {
+            const page = await edDoc.getPage(edPage + 1);
+            const base = page.getViewport({ scale: 1 });
+            edPtW = base.width; edPtH = base.height;
+            const fit = (document.getElementById('edScroll').clientWidth - 16) || 380;
+            const cw = Math.floor(fit * edZoom);
+            document.getElementById('edWrap').style.width = cw + 'px';
+            document.getElementById('edZoomLbl').textContent = Math.round(edZoom * 100) + '%';
+            const vp = page.getViewport({ scale: cw * Math.min(window.devicePixelRatio || 1, 2) / base.width });
+            const bg = document.getElementById('edBg'), ov = document.getElementById('edOv');
+            bg.width = ov.width = Math.floor(vp.width);
+            bg.height = ov.height = Math.floor(vp.height);
+            const ctx = bg.getContext('2d');
+            ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, bg.width, bg.height);
+            await page.render({ canvasContext: ctx, viewport: vp }).promise;
+            document.getElementById('edPageLbl').textContent = `Page ${edPage + 1} / ${edDoc.numPages}`;
+            edRedraw();
+        }
+
+        function edRedraw() {
+            const ov = document.getElementById('edOv'), ctx = ov.getContext('2d');
+            const W = ov.width, H = ov.height, k = W / edPtW;
+            ctx.clearRect(0, 0, W, H);
+            (edAnn[edPage] || []).forEach(a => {
+                if (a.t === 'text') {
+                    ctx.fillStyle = a.c; ctx.font = `${a.size * k}px Helvetica, Arial, sans-serif`;
+                    ctx.fillText(a.text, a.x * W, a.y * H);
+                } else if (a.t === 'draw') {
+                    ctx.strokeStyle = a.c; ctx.lineWidth = a.w * k; ctx.lineCap = ctx.lineJoin = 'round';
+                    ctx.beginPath();
+                    a.pts.forEach((p, i) => i ? ctx.lineTo(p[0] * W, p[1] * H) : ctx.moveTo(p[0] * W, p[1] * H));
+                    ctx.stroke();
+                } else if (a.t === 'hl' || a.t === 'wo') {
+                    ctx.globalAlpha = a.t === 'hl' ? 0.4 : 1; ctx.fillStyle = a.c;
+                    ctx.fillRect(a.x * W, a.y * H, a.w * W, a.h * H); ctx.globalAlpha = 1;
+                } else if (a.t === 'img') {
+                    ctx.drawImage(a.img, a.x * W, a.y * H, a.w * W, a.h * H);
+                }
+            });
+        }
+
+        function edTool(name) {
+            edToolName = name;
+            document.querySelectorAll('.ed-tools .mini-btn[data-tool]').forEach(b => b.classList.toggle('active', b.dataset.tool === name));
+            document.getElementById('edHint').textContent = ED_HINT[name];
+            if (ED_COLOR[name]) document.getElementById('edColor').value = ED_COLOR[name];
+            const ovEl = document.getElementById('edOv');
+            ovEl.style.touchAction = name === 'pan' ? 'auto' : 'none';
+            ovEl.style.cursor = name === 'pan' ? 'grab' : 'crosshair';
+            if (name === 'img' && !edImg) document.getElementById('edImgInput').click();
+        }
+
+        async function edImgPicked() {
+            const input = document.getElementById('edImgInput'), f = input.files[0];
+            if (!f) return;
+            try {
+                const img = new Image();
+                img.src = URL.createObjectURL(f);
+                await img.decode();
+                edImg = { bytes: new Uint8Array(await f.arrayBuffer()), mime: f.type, img };
+                document.getElementById('edHint').textContent = "Image ready. " + ED_HINT.img;
+            } catch (e) { alert("Could not load that image."); }
+            input.value = '';
+        }
+
+        function edPos(e) {
+            const r = document.getElementById('edOv').getBoundingClientRect();
+            return [Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height))];
+        }
+
+        function edDown(e) {
+            if (!edDoc || edToolName === 'pan') return;
+            e.preventDefault();
+            const [x, y] = edPos(e);
+            const list = (edAnn[edPage] = edAnn[edPage] || []);
+            const c = document.getElementById('edColor').value, sz = +document.getElementById('edSize').value;
+            if (edToolName === 'text') {
+                const text = document.getElementById('edText').value.trim();
+                if (!text) { document.getElementById('edHint').textContent = "Type your text in the box first, then tap the page."; return; }
+                list.push({ t: 'text', x, y, text, size: 8 + sz * 2, c });
+            } else if (edToolName === 'draw') {
+                edDrag = { t: 'draw', pts: [[x, y]], c, w: sz }; list.push(edDrag);
+            } else if (edToolName === 'hl' || edToolName === 'wo') {
+                edDrag = { t: edToolName, x, y, w: 0, h: 0, sx: x, sy: y, c: edToolName === 'wo' ? '#ffffff' : c }; list.push(edDrag);
+            } else if (edToolName === 'img') {
+                if (!edImg) { document.getElementById('edImgInput').click(); return; }
+                const w = sz * 0.05, h = w * (edPtW / edPtH) * edImg.img.height / edImg.img.width;
+                list.push({ t: 'img', x: x - w / 2, y: y - h / 2, w, h, img: edImg.img, bytes: edImg.bytes, mime: edImg.mime });
+            }
+            if (edDrag) document.getElementById('edOv').setPointerCapture(e.pointerId);
+            edRedraw();
+        }
+
+        function edMove(e) {
+            if (!edDrag) return;
+            const [x, y] = edPos(e);
+            if (edDrag.t === 'draw') edDrag.pts.push([x, y]);
+            else { edDrag.x = Math.min(edDrag.sx, x); edDrag.y = Math.min(edDrag.sy, y); edDrag.w = Math.abs(x - edDrag.sx); edDrag.h = Math.abs(y - edDrag.sy); }
+            edRedraw();
+        }
+
+        function edUp() {
+            if (!edDrag) return;
+            const list = edAnn[edPage];
+            if (edDrag.t === 'draw' && edDrag.pts.length === 1) edDrag.pts.push(edDrag.pts[0]);
+            if (edDrag.t !== 'draw' && (edDrag.w < 0.005 || edDrag.h < 0.005)) list.splice(list.indexOf(edDrag), 1);
+            edDrag = null; edRedraw();
+        }
+
+        (function () {
+            const ov = document.getElementById('edOv');
+            ov.addEventListener('pointerdown', edDown);
+            ov.addEventListener('pointermove', edMove);
+            ov.addEventListener('pointerup', edUp);
+            ov.addEventListener('pointercancel', edUp);
+        })();
+
+        async function edZoomBy(d) {
+            if (!edDoc) return;
+            edZoom = d === 0 ? 1 : Math.min(4, Math.max(0.5, edZoom + d));
+            await edRender();
+        }
+
+        function edUndo() { const l = edAnn[edPage]; if (l && l.length) { l.pop(); edRedraw(); } }
+
+        async function edNav(d) {
+            if (!edDoc) return;
+            edPage = Math.min(edDoc.numPages - 1, Math.max(0, edPage + d));
+            await edRender();
+        }
+
+        async function edSave() {
+            if (!edBytes) return alert("Select a PDF first!");
+            if (!Object.values(edAnn).some(l => l.length)) return alert("Add something to the PDF first!");
+            document.getElementById('edSave').disabled = true;
+            try {
+                updateProgress(1, 2, "Building PDF...");
+                const pdf = await PDFLib.PDFDocument.load(edBytes.slice());
+                const font = await pdf.embedFont(PDFLib.StandardFonts.Helvetica);
+                const pages = pdf.getPages(), cache = new Map();
+                const hex = c => { const n = parseInt(c.slice(1), 16); return PDFLib.rgb((n >> 16 & 255) / 255, (n >> 8 & 255) / 255, (n & 255) / 255); };
+                for (const [pi, list] of Object.entries(edAnn)) {
+                    const p = pages[+pi], { width: W, height: H } = p.getSize();
+                    for (const a of list) {
+                        if (a.t === 'text') p.drawText(a.text, { x: a.x * W, y: H - a.y * H, size: a.size, font, color: hex(a.c) });
+                        else if (a.t === 'draw') for (let i = 1; i < a.pts.length; i++)
+                            p.drawLine({ start: { x: a.pts[i - 1][0] * W, y: H - a.pts[i - 1][1] * H }, end: { x: a.pts[i][0] * W, y: H - a.pts[i][1] * H }, thickness: a.w, color: hex(a.c), lineCap: PDFLib.LineCapStyle.Round });
+                        else if (a.t === 'hl' || a.t === 'wo')
+                            p.drawRectangle({ x: a.x * W, y: H - (a.y + a.h) * H, width: a.w * W, height: a.h * H, color: hex(a.c), opacity: a.t === 'hl' ? 0.4 : 1 });
+                        else if (a.t === 'img') {
+                            let im = cache.get(a.bytes);
+                            if (!im) { im = a.mime === 'image/png' ? await pdf.embedPng(a.bytes) : await pdf.embedJpg(a.bytes); cache.set(a.bytes, im); }
+                            p.drawImage(im, { x: a.x * W, y: H - (a.y + a.h) * H, width: a.w * W, height: a.h * H });
+                        }
+                    }
+                }
+                downloadFile(await pdf.save(), edName + "_edited.pdf");
+                finish("Edited PDF Saved!");
+            } catch (e) { alert(e.message); finish("Error!"); }
+        }
+
+        // --- HELPERS ---
+        function downloadFile(bytes, name) {
+            const blob = new Blob([bytes], { type: 'application/pdf' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = name;
+            link.click();
+            setTimeout(() => URL.revokeObjectURL(link.href), 100);
+        }
+
+        function resetAll() {
+            document.getElementById('images').value = '';
+            document.getElementById('pdfs').value = '';
+            mergeFiles = []; mergeLast = []; mergeRender();
+            document.getElementById('splitInput').value = '';
+            document.getElementById('compressInput').value = '';
+            document.getElementById('rotateInput').value = '';
+            document.getElementById('p2iInput').value = '';
+            document.getElementById('p2wInput').value = '';
+            document.getElementById('w2pInput').value = '';
+            edBytes = null; edDoc = null; edAnn = {}; edDrag = null;
+            document.getElementById('edInput').value = '';
+            document.getElementById('edWork').style.display = 'none';
+            vwFiles = []; vwCur = -1; vwToken++;
+            document.getElementById('vwInput').value = '';
+            document.getElementById('vwFiles').innerHTML = '';
+            document.getElementById('vwGrid').innerHTML = '';
+            document.getElementById('vwWork').style.display = 'none';
+            document.getElementById('rotate-grid').innerHTML = '';
+            document.getElementById('rotate-controls').style.display = 'none';
+            rotateBytes = null; rotatePages = []; rotateExtra = [];
+            document.getElementById("progress-container").style.display = 'none';
+            document.querySelectorAll('.main-btn').forEach(b => b.disabled = false);
+        }
+        // --- PDF TO WORD / WORD TO PDF ---
+        const xesc = s => String(s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const baseName = f => f.name.replace(/\.[^/.]+$/, '');
+        function saveBlob(blob, name) {
+            const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+            document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        }
+
+        // --- PDF TO WORD: exact-position engine ---
+        let p2wId = 100;
+        function p2wSegs(items, pageH, ctx) {
+            const its = items.map(i => {
+                let nm = ''; try { nm = ctx.page.commonObjs.get(i.fontName).name || ''; } catch (e) { }
+                const st = (ctx.styles && ctx.styles[i.fontName]) || {};
+                return { s: i.str, x: i.transform[4], y: i.transform[5], h: Math.abs(i.transform[3]) || i.height || 10, w: i.width || 0,
+                    b: /bold|black|heavy|semibold|demi/i.test(nm), it: /italic|oblique/i.test(nm), serif: st.fontFamily === 'serif' || /times|serif|cambria|georgia/i.test(nm) };
+            });
+            its.sort((a, b) => b.y - a.y || a.x - b.x);
+            const lines = [];
+            its.forEach(t => {
+                const L = lines[lines.length - 1];
+                if (L && Math.abs(L.y - t.y) < Math.max(2, t.h * 0.35)) L.items.push(t); else lines.push({ y: t.y, items: [t] });
+            });
+            const segs = [], masks = [];
+            lines.forEach(L => {
+                L.items.sort((a, b) => a.x - b.x);
+                let cur = null, end = 0, last = '';
+                L.items.forEach(t => {
+                    const base = pageH - L.y;
+                    masks.push({ x0: t.x - 1, x1: t.x + t.w + 1, y0: base - 0.95 * t.h - 1, y1: base + 0.3 * t.h + 1 });
+                    let txt = t.s;
+                    if (cur && t.x - end > Math.max(t.h, 6)) cur = null;
+                    if (!cur) { cur = { x: t.x, base, size: t.h, w: 0, serif: t.serif, runs: [] }; segs.push(cur); txt = txt.replace(/^\s+/, ''); last = ''; }
+                    else if (t.x - end > t.h * 0.15 && !/\s$/.test(last) && !/^\s/.test(txt)) txt = ' ' + txt;
+                    cur.runs.push({ t: txt, b: t.b, i: t.it, serif: t.serif, h: t.h });
+                    cur.size = Math.max(cur.size, t.h); end = t.x + t.w; cur.w = end - cur.x; last = txt;
+                });
+            });
+            return { segs, masks };
+        }
+
+        function p2wBoxes(img, W, H, sc, masks) {
+            const lum = new Int16Array(W * H);
+            for (let i = 0, p = 0; i < W * H; i++, p += 4) lum[i] = (img[p] * 77 + img[p + 1] * 150 + img[p + 2] * 29) >> 8;
+            masks.forEach(m => {
+                const x0 = Math.max(0, Math.floor(m.x0 * sc)), x1 = Math.min(W, Math.ceil(m.x1 * sc)), y0 = Math.max(0, Math.floor(m.y0 * sc)), y1 = Math.min(H, Math.ceil(m.y1 * sc));
+                for (let y = y0; y < y1; y++) lum.fill(-1, y * W + x0, y * W + x1);
+            });
+            const hex = i => ((1 << 24) | (img[i * 4] << 16) | (img[i * 4 + 1] << 8) | img[i * 4 + 2]).toString(16).slice(1);
+            const minLen = Math.round(14 * sc);
+            const pass = (mode, vertical) => {
+                const R = vertical ? W : H, C = vertical ? H : W;
+                const ix = (r, c) => vertical ? c * W + r : r * W + c;
+                const done = []; let act = [];
+                for (let r = 0; r < R; r++) {
+                    const runs = [];
+                    let c = 0;
+                    while (c < C) {
+                        const v = lum[ix(r, c)];
+                        const ok = mode === 'dark' ? (v >= 0 && v < 170) : (v >= 170 && v <= 248);
+                        if (!ok) { c++; continue; }
+                        let c1 = c + 1, real = 1, mn = v, mi = ix(r, c);
+                        for (; c1 < C; c1++) {
+                            const u = lum[ix(r, c1)];
+                            if (u === -1) continue;
+                            if (mode === 'dark' ? u < 170 : (u >= 170 && u <= 248 && Math.abs(u - v) < 10)) { real++; if (u < mn) { mn = u; mi = ix(r, c1); } } else break;
+                        }
+                        while (c1 > c + 1 && lum[ix(r, c1 - 1)] === -1) c1--;
+                        if (c1 - c >= (mode === 'dark' ? minLen : minLen * 2) && real >= 0.6 * (c1 - c)) runs.push({ c0: c, c1, r0: r, r1: r + 1, mn, col: hex(mi) });
+                        c = c1;
+                    }
+                    const prev = act, cont = new Set(), nxt = [];
+                    runs.forEach(run => {
+                        const m = prev.find(a => !cont.has(a) && a.r1 === r && Math.abs(a.c0 - run.c0) <= 3 && Math.abs(a.c1 - run.c1) <= 3);
+                        if (m) { cont.add(m); m.r1 = r + 1; if (run.mn < m.mn) { m.mn = run.mn; m.col = run.col; } nxt.push(m); } else nxt.push(run);
+                    });
+                    prev.forEach(a => { if (!cont.has(a)) done.push(a); });
+                    act = nxt;
+                }
+                return done.concat(act);
+            };
+            const toRect = (a, vertical) => {
+                const t = Math.max(a.r1 - a.r0, 1.5 * sc / 2) / sc, l = (a.c1 - a.c0) / sc;
+                return vertical ? { x: a.r0 / sc, y: a.c0 / sc, w: t, h: l, c: a.col } : { x: a.c0 / sc, y: a.r0 / sc, w: l, h: t, c: a.col };
+            };
+            const out = [];
+            pass('light', false).filter(a => a.r1 - a.r0 >= 6).forEach(a => out.push(toRect(a, false)));
+            const hd = pass('dark', false);
+            const thick = 2.6 * sc;
+            hd.forEach(a => {
+                if (a.r1 - a.r0 > thick) { for (let y = a.r0; y < a.r1; y++) lum.fill(255, y * W + a.c0, y * W + a.c1); }
+                out.push(toRect(a, false));
+            });
+            pass('dark', true).forEach(a => out.push(toRect(a, true)));
+            return out.length > 500 ? [] : out;
+        }
+
+        function p2wShape(x, y, w, h, fill, txbx, z) {
+            const E = v => Math.max(1, Math.round(v * 12700)), P = v => Math.max(0, Math.round(v * 12700)), id = ++p2wId;
+            const sp = txbx ? '<a:noFill/>' : `<a:solidFill><a:srgbClr val="${fill}"/></a:solidFill>`;
+            return `<w:r><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wp:anchor distT="0" distB="0" distL="0" distR="0" simplePos="0" relativeHeight="${z}" behindDoc="${txbx ? 0 : 1}" locked="0" layoutInCell="1" allowOverlap="1"><wp:simplePos x="0" y="0"/><wp:positionH relativeFrom="page"><wp:posOffset>${P(x)}</wp:posOffset></wp:positionH><wp:positionV relativeFrom="page"><wp:posOffset>${P(y)}</wp:posOffset></wp:positionV><wp:extent cx="${E(w)}" cy="${E(h)}"/><wp:effectExtent l="0" t="0" r="0" b="0"/><wp:wrapNone/><wp:docPr id="${id}" name="Shape ${id}"/><wp:cNvGraphicFramePr/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><wps:wsp><wps:cNvSpPr${txbx ? ' txBox="1"' : ''}/><wps:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${E(w)}" cy="${E(h)}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom>${sp}<a:ln><a:noFill/></a:ln></wps:spPr>${txbx ? `<wps:txbx><w:txbxContent>${txbx}</w:txbxContent></wps:txbx>` : ''}<wps:bodyPr rot="0" vert="horz" wrap="none" lIns="0" tIns="0" rIns="0" bIns="0" anchor="t" anchorCtr="0"><a:noAutofit/></wps:bodyPr></wps:wsp></a:graphicData></a:graphic></wp:anchor></w:drawing></mc:Choice></mc:AlternateContent></w:r>`;
+        }
+
+        function p2wAssemble(segs, rects, pageBreak) {
+            let z = 1000, out = '';
+            rects.forEach(r => { out += p2wShape(r.x, r.y, r.w, r.h, r.c, '', z++); });
+            segs.forEach(s => {
+                const asc = s.serif ? 0.891 : 0.952;
+                const full = s.runs.map(r => r.t).join('');
+                const mw = p2wMeasure(full, s.size, s.serif);
+                const wp = mw > 0 ? Math.max(50, Math.min(150, Math.round(s.w / mw * 100))) : 100;
+                const runs = s.runs.map(r => {
+                    const f = r.serif ? 'Times New Roman' : 'Calibri';
+                    return `<w:r><w:rPr><w:rFonts w:ascii="${f}" w:hAnsi="${f}" w:cs="${f}"/>${r.b ? '<w:b/>' : ''}${r.i ? '<w:i/>' : ''}${wp !== 100 ? `<w:w w:val="${wp}"/>` : ''}<w:sz w:val="${Math.max(2, Math.round(r.h * 2))}"/></w:rPr><w:t xml:space="preserve">${xesc(r.t)}</w:t></w:r>`;
+                }).join('');
+                const para = `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:ind w:left="0" w:right="0"/></w:pPr>${runs}</w:p>`;
+                out += p2wShape(s.x, s.base - asc * s.size, s.w + s.size + 6, s.size * 1.3, '', para, z++);
+            });
+            return `<w:p><w:pPr>${pageBreak ? '<w:pageBreakBefore/>' : ''}<w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/></w:pPr>${out}</w:p>`;
+        }
+
+        function p2wDocXml(body, pwTw, phTw) {
+            return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' + `<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"><w:body>${body}<w:sectPr><w:pgSz w:w="${pwTw}" w:h="${phTw}"/><w:pgMar w:top="360" w:right="360" w:bottom="360" w:left="360" w:header="0" w:footer="0" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+        }
+
+        function p2wOcrSegs(data, sc) {
+            const med1 = a => { const b = a.slice().sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
+            const lines = (data.lines || []).filter(l => l.text && /[A-Za-z0-9]/.test(l.text) && l.confidence >= 20 && l.bbox.y1 > l.bbox.y0);
+            const segs = [], masks = [];
+            lines.forEach(l => {
+                l.ws = (l.words || []).filter(w => w.text && w.text.trim() && w.confidence >= 12 && w.bbox.y1 > w.bbox.y0);
+                l.wh = l.ws.length ? med1(l.ws.map(w => w.bbox.y1 - w.bbox.y0)) : 0;
+                l.wb = l.ws.length ? med1(l.ws.map(w => w.bbox.y1)) : 0;
+            });
+            const ok = lines.filter(l => l.ws.length);
+            if (!ok.length) return { segs, masks };
+            const med = med1(ok.map(l => l.wh)) || 20;
+            ok.forEach(l => {
+                const lh = l.wh;
+                const size = Math.max(6, Math.min(med / sc / 0.85 * 1.5, Math.round(lh / sc / 0.85 * 2) / 2));
+                const bold = lh > med * 1.2;
+                masks.push({ x0: l.bbox.x0 / sc - 1, x1: l.bbox.x1 / sc + 1, y0: l.bbox.y0 / sc - 1, y1: l.bbox.y1 / sc + 1 });
+                let cur = null;
+                l.ws.forEach(w => {
+                    if (!cur || w.bbox.x0 - cur.x1 > med * 1.4) {
+                        cur = { x: w.bbox.x0 / sc, x1: w.bbox.x1, base: l.wb / sc - size * 0.2, size, w: 0, serif: false, cs: 0, n: 0, runs: [{ t: w.text, b: bold, i: false, serif: false, h: size }] };
+                        segs.push(cur);
+                    } else cur.runs[0].t += ' ' + w.text;
+                    cur.x1 = w.bbox.x1; cur.w = cur.x1 / sc - cur.x; cur.cs += w.confidence; cur.n++;
+                });
+            });
+            return { segs: segs.filter(g => g.runs[0].t.length > 3 || g.cs / g.n >= 60), masks };
+        }
+
+        const p2wMC = document.createElement('canvas').getContext('2d');
+        function p2wMeasure(t, size, serif) {
+            p2wMC.font = `${size * 4}px ${serif ? '"Times New Roman", Times, serif' : 'Calibri, Carlito, Arial, sans-serif'}`;
+            return p2wMC.measureText(t).width / 4;
+        }
+        async function p2wRender(page, sc) {
+            const v = page.getViewport({ scale: sc });
+            const cv = document.createElement('canvas'); cv.width = Math.round(v.width); cv.height = Math.round(v.height);
+            const ctx = cv.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height);
+            await page.render({ canvasContext: ctx, viewport: v }).promise;
+            return cv;
+        }
+
+        let ocrWorker = null;
+        async function ocrPage(page, n, total) {
+            try {
+                if (typeof Tesseract === 'undefined') return null;
+                if (!ocrWorker) { updateProgress(n, total, 'Loading OCR engine (needs internet the first time)...'); ocrWorker = await Tesseract.createWorker('eng'); }
+                const sc = 3, cv = await p2wRender(page, sc);
+                updateProgress(n, total, `Reading text on page ${n} of ${total} (OCR)...`);
+                const { data } = await ocrWorker.recognize(cv);
+                const o = p2wOcrSegs(data, sc);
+                return o.segs.length ? { segs: o.segs, masks: o.masks, cv, sc } : null;
+            } catch (e) { console.error('OCR failed', e); return null; }
+        }
+
+        async function pdfToWord() {
+            const f = document.getElementById('p2wInput').files[0];
+            if (!f) return alert('Select a PDF!');
+            const mode = document.querySelector('input[name="p2wmode"]:checked').value;
+            document.getElementById('p2wBtn').disabled = true;
+            p2wId = 100;
+            try {
+                const pdf = await pdfjsLib.getDocument({ data: await f.arrayBuffer() }).promise;
+                const zip = new JSZip(); let body = '', rels = '', img = 0, scans = 0, pics = 0, pwTw = 11906, phTw = 16838;
+                for (let n = 1; n <= pdf.numPages; n++) {
+                    updateProgress(n, pdf.numPages, `Converting page ${n} of ${pdf.numPages}...`);
+                    const page = await pdf.getPage(n); const vp = page.getViewport({ scale: 1 });
+                    if (n === 1) { pwTw = Math.round(vp.width * 20); phTw = Math.round(vp.height * 20); }
+                    let segs = null, masks = [], cv = null, sc = 2;
+                    if (mode === 'text') {
+                        try { await page.getOperatorList(); } catch (e) { }
+                        const tc = await page.getTextContent();
+                        const items = tc.items.filter(i => i.str && i.str.trim());
+                        if (items.length && items.map(i => i.str).join('').replace(/\s/g, '').length >= 15) {
+                            const r = p2wSegs(items, vp.height, { page, styles: tc.styles });
+                            segs = r.segs; masks = r.masks; cv = await p2wRender(page, sc);
+                        } else {
+                            const o = await ocrPage(page, n, pdf.numPages);
+                            if (o) { segs = o.segs; masks = o.masks; cv = o.cv; sc = o.sc; scans++; } else pics++;
+                        }
+                    }
+                    if (segs) {
+                        const id = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height);
+                        body += p2wAssemble(segs, p2wBoxes(id.data, cv.width, cv.height, sc, masks), n > 1);
+                        continue;
+                    }
+                    const cv2 = await p2wRender(page, 2);
+                    const blob = await new Promise(r => cv2.toBlob(r, 'image/jpeg', 0.85));
+                    img++; zip.file(`word/media/img${img}.jpg`, blob);
+                    rels += `<Relationship Id="rId${img + 10}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/img${img}.jpg"/>`;
+                    const k = Math.min((pwTw - 720) / (vp.width * 20), (phTw - 760) / (vp.height * 20));
+                    const cx = Math.round(vp.width * 20 * k * 635), cy = Math.round(vp.height * 20 * k * 635);
+                    body += `<w:p><w:pPr>${n > 1 ? '<w:pageBreakBefore/>' : ''}<w:spacing w:before="0" w:after="0"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${++p2wId}" name="Page ${n}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${img}" name="img${img}.jpg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rId${img + 10}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+                }
+                const H = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+                zip.file('[Content_Types].xml', H + '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="jpg" ContentType="image/jpeg"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>');
+                zip.file('_rels/.rels', H + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>');
+                zip.file('word/_rels/document.xml.rels', H + `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${rels}</Relationships>`);
+                zip.file('word/document.xml', p2wDocXml(body, pwTw, phTw));
+                const out = await zip.generateAsync({ type: 'blob', mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', compression: 'DEFLATE' });
+                saveBlob(out, baseName(f) + '.docx');
+                finish('Word file saved!' + (scans ? ` ${scans} scanned page(s) were read with OCR.` : '') + (pics ? ` ${pics} page(s) could not be read and were kept as pictures.` : ''));
+            } catch (e) { console.error(e); alert('Could not convert this PDF: ' + e.message); finish('Conversion failed.'); }
+            finally { if (ocrWorker) { try { ocrWorker.terminate(); } catch (e) { } ocrWorker = null; } }
+        }
+
+        async function wordToPdf() {
+            const files = [...document.getElementById('w2pInput').files];
+            if (!files.length) return alert('Select Word (.docx) files!');
+            document.getElementById('w2pBtn').disabled = true;
+            const { jsPDF } = window.jspdf; const host = document.getElementById('w2pRender');
+            try {
+                for (let i = 0; i < files.length; i++) {
+                    updateProgress(i, files.length, `Converting ${files[i].name}...`);
+                    const res = await mammoth.convertToHtml({ arrayBuffer: await files[i].arrayBuffer() });
+                    host.innerHTML = res.value;
+                    await Promise.all([...host.querySelectorAll('img')].map(im => im.complete ? 1 : new Promise(r => { im.onload = im.onerror = r; })));
+                    const pdf = new jsPDF({ unit: 'pt', format: 'a4' });
+                    await new Promise(resolve => pdf.html(host, { callback: resolve, x: 0, y: 0, margin: [72, 72, 72, 72], autoPaging: 'text', width: 451, windowWidth: 602, html2canvas: { scale: 2, useCORS: true } }));
+                    pdf.save(baseName(files[i]) + '.pdf');
+                    host.innerHTML = '';
+                    updateProgress(i + 1, files.length, `Saved ${i + 1} of ${files.length}`);
+                }
+                finish('PDF saved!');
+            } catch (e) { console.error(e); host.innerHTML = ''; alert('Could not convert: ' + e.message + '. Make sure the file is a .docx.'); finish('Conversion failed.'); }
+        }
+
+        // --- VIDEO SCRIPT ---
+        const video = document.getElementById("bg-video");
+
+        video.addEventListener("ended", () => {
+            video.currentTime = 0;
+            video.play();
+        });
+    </script>
+<script>
+(function () {
+"use strict";
+// ====================================
+// DATABASES (edit the lists below to update the tool)
+// ====================================
+const ports = [
+
+    {port:"Shanghai", visa:"Chinese Visa"},
+    {port:"Cozumel", visa:"NA"},
+
+    {port:"Bridgetown", visa:"OKTB"},
+    {port:"Busan", visa:"OKTB"},
+    {port:"Casablanca", visa:"OKTB"},
+    {port:"Dubai", visa:"OKTB"},
+    {port:"Durban", visa:"OKTB"},
+    {port:"Istanbul", visa:"OKTB"},
+    {port:"Jeddah", visa:"OKTB"},
+    {port:"Kotor", visa:"OKTB"},
+    {port:"Kusadasi", visa:"OKTB"},
+    {port:"La Goulette", visa:"OKTB"},
+    {port:"Limassol", visa:"OKTB"},
+    {port:"Nassau", visa:"OKTB"},
+    {port:"Philipsburg", visa:"OKTB"},
+    {port:"Rio de Janeiro", visa:"OKTB"},
+    {port:"Safaga", visa:"OKTB"},
+    {port:"Santos", visa:"OKTB"},
+    {port:"Singapore", visa:"OKTB"},
+    {port:"Sokhna", visa:"OKTB"},
+    {port:"Yokohama", visa:"OKTB"},
+
+    {port:"Valletta", visa:"OKTB / Schengen Visa"},
+
+    {port:"Southampton", visa:"Panama Book"},
+
+    {port:"Barcelona", visa:"Schengen Visa"},
+    {port:"Bari", visa:"Schengen Visa"},
+    {port:"Bilbao", visa:"Schengen Visa"},
+    {port:"Brindisi", visa:"Schengen Visa"},
+    {port:"Cadiz", visa:"Schengen Visa"},
+    {port:"Civitavecchia", visa:"Schengen Visa"},
+    {port:"Fort De France", visa:"Schengen Visa"},
+    {port:"Genoa", visa:"Schengen Visa"},
+    {port:"Philipsburg", visa:"Schengen Visa"},
+    {port:"Helsinki", visa:"Schengen Visa"},
+    {port:"Kiel", visa:"Schengen Visa"},
+    {port:"La Sprezia", visa:"Schengen Visa"},
+    {port:"Le Havre", visa:"Schengen Visa"},
+    {port:"Lisbon", visa:"Schengen Visa"},
+    {port:"Malaga", visa:"Schengen Visa"},
+    {port:"Marseille", visa:"Schengen Visa"},
+    {port:"Monfalcone", visa:"Schengen Visa"},
+    {port:"Naples", visa:"Schengen Visa"},
+    {port:"Palermo", visa:"Schengen Visa"},
+    {port:"Palma de Mallorca", visa:"Schengen Visa"},
+    {port:"Piraeus", visa:"Schengen Visa"},
+    {port:"Port of Spain", visa:"Schengen Visa"},
+    {port:"Rotterdam", visa:"Schengen Visa"},
+    {port:"Saint Nazaire", visa:"Schengen Visa"},
+    {port:"Salvador", visa:"Schengen Visa"},
+    {port:"Santa Cruz de Tenerife", visa:"Schengen Visa"},
+    {port:"Siracusa", visa:"Schengen Visa"},
+    {port:"Trieste", visa:"Schengen Visa"},
+    {port:"Valencia", visa:"Schengen Visa"},
+    {port:"Venice", visa:"Schengen Visa"},
+    {port:"Warnemunde", visa:"Schengen Visa"},
+
+    {port:"Copenhagen", visa:"Schengen Visa / OKTB"},
+
+    {port:"South Queensferry", visa:"UK Visa"},
+
+    {port:"Miami", visa:"US Visa"},
+    {port:"New York City", visa:"US Visa"},
+    {port:"Ocean Cay", visa:"US Visa"},
+    {port:"Port Canaveral", visa:"US Visa"},
+    {port:"Galveston", visa:"US Visa"},
+
+    {port:"Hamburg", visa:"German Visa"}
+
+];
+
+
+// ====================================
+// PANAMA VESSEL DATABASE
+// ====================================
+
+const panamaVessels = [
+
+    "MSC ARMONIA",
+    "MSC DIVINA",
+    "MSC FANTASIA",
+    "MSC LIRICA",
+    "MSC MAGNIFICA",
+    "MSC MUSICA",
+    "MSC OPERA",
+    "MSC ORCHESTRA",
+    "MSC POESIA",
+    "MSC PREZIOSA",
+    "MSC SINFONIA",
+    "MSC SPLENDIDA",
+    "MSC VIRTUOSA"
+
+];
+
+
+// ====================================
+// CREW DEPARTMENT DATABASE
+// ====================================
+
+const departmentRecords = [
+
+    ["F&B","Galley","Asst. Kitchen Steward"],
+    ["F&B","Galley","CDP Buffet"],
+    ["F&B","Galley","CDP Butcher"],
+    ["F&B","Galley","CDP Chocolatier JPM"],
+    ["F&B","Galley","CDP Chocolatier VENCHI"],
+    ["F&B","Galley","CDP Crew"],
+    ["F&B","Galley","CDP Entremetier"],
+    ["F&B","Galley","CDP Gardemanger"],
+    ["F&B","Galley","CDP Pantry"],
+    ["F&B","Galley","CDP Poissonier"],
+    ["F&B","Galley","CDP Rotissier"],
+    ["F&B","Galley","CDP Saucier"],
+    ["F&B","Galley","Chef Baker"],
+    ["F&B","Galley","Chef Pastry"],
+    ["F&B","Galley","Chef Tournant"],
+    ["F&B","Galley","Chef's Office admin"],
+    ["F&B","Galley","Commis Chocolatier JPM"],
+    ["F&B","Galley","Commis Chocolatier VENCHI"],
+    ["F&B","Galley","Commis I"],
+    ["F&B","Galley","Commis I Baker"],
+    ["F&B","Galley","Commis I Butcher"],
+    ["F&B","Galley","Commis I Pastry"],
+    ["F&B","Galley","Commis II"],
+    ["F&B","Galley","Commis II Baker"],
+    ["F&B","Galley","Commis II Butcher"],
+    ["F&B","Galley","Commis II Chocolatier JPM"],
+    ["F&B","Galley","Commis II Chocolatier VENCHI"],
+    ["F&B","Galley","Commis II Pastry"],
+    ["F&B","Galley","DCDP"],
+    ["F&B","Galley","DCDP Baker"],
+    ["F&B","Galley","DCDP Butcher"],
+    ["F&B","Galley","DCDP CG"],
+    ["F&B","Galley","DCDP Chocolatier"],
+    ["F&B","Galley","DCDP Pastry"],
+    ["F&B","Galley","Executive Chef"],
+    ["F&B","Galley","Executive Pastry Chef"],
+    ["F&B","Galley","Executive Sous Chef"],
+    ["F&B","Galley","Food Area Supervisor"],
+    ["F&B","Galley","Ice Carver"],
+    ["F&B","Galley","Kitchen Steward"],
+    ["F&B","Galley","Kitchen Utililty"],
+    ["F&B","Galley","Maitre Chocolatier JPM"],
+    ["F&B","Galley","Maitre Chocolatier VENCHI"],
+    ["F&B","Galley","Mozzarella Maker"],
+    ["F&B","Galley","Pizzamaker"],
+    ["F&B","Galley","Sous Chef"],
+
+    ["F&B","Hotel Management","Asst. Crew Purser"],
+    ["F&B","Hotel Management","Asst. F&B Director"],
+    ["F&B","Hotel Management","Asst. Finance Director"],
+    ["F&B","Hotel Management","Crew Purser"],
+    ["F&B","Hotel Management","Director Of Hotel Services"],
+    ["F&B","Hotel Management","F&B Director"],
+    ["F&B","Hotel Management","Finance Director"],
+    ["F&B","Hotel Management","Hotel Admin"],
+    ["F&B","Hotel Management","Hotel Director"],
+    ["F&B","Hotel Management","Immigration Purser"],
+
+    ["F&B","Hotel Store","Asst. Hotel Store Supervisor"],
+    ["F&B","Hotel Store","Hotel Store Supervisor"],
+
+    ["F&B","Provision","1st F&B Storekeeper"],
+    ["F&B","Provision","2nd F&B Storekeeper"],
+    ["F&B","Provision","Asst. F&B Storekeeper"],
+    ["F&B","Provision","Bottlekeeper"],
+    ["F&B","Provision","F&B Controller"],
+    ["F&B","Provision","F&B Store Supervisor"],
+
+    ["F&B","Provision & Store Management","Inventory Officer"]
+
+];
+
+
+// ====================================
+// NCIII REQUIREMENT DATABASE
+// ====================================
+
+const ncIIIRecords = [
+
+    ["Galley", "CDP Buffet", "COOK"],
+    ["Galley", "CDP Butcher", "COOK"],
+    ["Galley", "CDP Chocolatier JPM", "COOK"],
+    ["Galley", "CDP Chocolatier VENCHI", "COOK"],
+    ["Galley", "CDP Crew", "COOK"],
+    ["Galley", "CDP Entremetier", "COOK"],
+    ["Galley", "CDP Gardemanger", "COOK"],
+    ["Galley", "CDP Pantry", "COOK"],
+    ["Galley", "CDP Poissonier", "COOK"],
+    ["Galley", "CDP Rotissier", "COOK"],
+    ["Galley", "CDP Saucier", "COOK"],
+    ["Galley", "Chef Baker", "COOK"],
+    ["Galley", "Chef Pastry", "COOK"],
+    ["Galley", "Chef Tournant", "COOK"],
+    ["Galley", "Commis Chocolatier JPM", "COOK"],
+    ["Galley", "Commis Chocolatier VENCHI", "COOK"],
+    ["Galley", "Commis I", "COOK"],
+    ["Galley", "Commis I Baker", "COOK"],
+    ["Galley", "Commis I Butcher", "COOK"],
+    ["Galley", "Commis I Pastry", "COOK"],
+    ["Galley", "Commis II", "COOK"],
+    ["Galley", "Commis II Baker", "COOK"],
+    ["Galley", "Commis II Butcher", "COOK"],
+    ["Galley", "Commis II Chocolatier JPM", "COOK"],
+    ["Galley", "Commis II Chocolatier VENCHI", "COOK"],
+    ["Galley", "Commis II Pastry", "COOK"],
+    ["Galley", "DCDP", "COOK"],
+    ["Galley", "DCDP Baker", "COOK"],
+    ["Galley", "DCDP Butcher", "COOK"],
+    ["Galley", "DCDP CG", "COOK"],
+    ["Galley", "DCDP Chocolatier", "COOK"],
+    ["Galley", "DCDP Pastry", "COOK"],
+    ["Galley", "Executive Chef", "COOK"],
+    ["Galley", "Executive Pastry Chef", "COOK"],
+    ["Galley", "Executive Sous Chef", "COOK"],
+    ["Galley", "Maitre Chocolatier JPM", "COOK"],
+    ["Galley", "Maitre Chocolatier VENCHI", "COOK"],
+    ["Galley", "Mozzarella Maker", "COOK"],
+    ["Galley", "Pizzamaker", "COOK"],
+    ["Galley", "Sous Chef", "COOK"],
+    ["Specialty Restaurants", "CDP Hot Pot", "COOK"],
+    ["Specialty Restaurants", "CDP Pan Asian", "COOK"],
+    ["Specialty Restaurants", "CDP Steak House", "COOK"],
+    ["Specialty Restaurants", "CDP Sushi", "COOK"],
+    ["Specialty Restaurants", "CDP Teppanyaki", "COOK"],
+    ["Specialty Restaurants", "Commis I Fine Dining", "COOK"],
+    ["Specialty Restaurants", "Commis I Hot Pot", "COOK"],
+    ["Specialty Restaurants", "Commis I Pan Asian", "COOK"],
+    ["Specialty Restaurants", "Commis I Steak House", "COOK"],
+    ["Specialty Restaurants", "Commis I Sushi", "COOK"],
+    ["Specialty Restaurants", "Commis II Fine Dining", "COOK"],
+    ["Specialty Restaurants", "Commis II Hot Pot", "COOK"],
+    ["Specialty Restaurants", "Commis II Pan Asian", "COOK"],
+    ["Specialty Restaurants", "Commis II Steak House", "COOK"],
+    ["Specialty Restaurants", "Commis II Sushi", "COOK"],
+    ["Specialty Restaurants", "DCDP Fine Dining", "COOK"],
+    ["Specialty Restaurants", "DCDP Hot Pot", "COOK"],
+    ["Specialty Restaurants", "DCDP Pan Asian", "COOK"],
+    ["Specialty Restaurants", "DCDP Steak House", "COOK"],
+    ["Specialty Restaurants", "DCDP Sushi", "COOK"],
+    ["Specialty Restaurants", "DCDP Teppanyaki", "COOK"],
+    ["Specialty Restaurants", "CDP Fine Dining", "COOK"],
+    ["YC F&B", "YC CDP", "COOK"],
+    ["YC F&B", "YC Chef De Cuisine", "COOK"],
+    ["YC F&B", "YC Commis I", "COOK"],
+    ["YC F&B", "YC Commis II", "COOK"],
+    ["YC F&B", "YC DCDP", "COOK"],
+
+];
+
+
+
+
+// ====================================
+// HELPERS
+// ====================================
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+};
+const norm = s => s.trim().toLowerCase();
+
+// Name with the matched search text highlighted
+function nameNode(text, q) {
+    const n = el("div", "name");
+    const i = q ? text.toLowerCase().indexOf(q) : -1;
+    if (i < 0) { n.textContent = text; return n; }
+    n.append(text.slice(0, i), el("mark", null, text.slice(i, i + q.length)), text.slice(i + q.length));
+    return n;
+}
+
+function paint(boxId, rows, emptyText, countText) {
+    const box = $(boxId);
+    box.replaceChildren();
+    if (!rows.length) { box.append(el("p", "empty", emptyText)); return; }
+    box.append(...rows);
+    if (countText) box.append(el("p", "count", countText));
+}
+
+function makeRow(name, metaNodes, chipText, tone, q) {
+    const row = el("div", "row");
+    const left = el("div");
+    left.append(nameNode(name, q));
+    if (metaNodes && metaNodes.length) {
+        const meta = el("div", "meta");
+        meta.append(...metaNodes);
+        left.append(meta);
+    }
+    row.append(left, el("span", "chip " + tone, chipText));
+    return row;
+}
+
+function kv(label, value) {
+    const s = el("span", null, label + " ");
+    s.append(el("b", null, value));
+    return s;
+}
+
+const plural = (n, one, many) => n + " " + (n === 1 ? one : many);
+
+function bind(inputId, run) {
+    const input = $(inputId), field = input.parentElement;
+    const go = () => {
+        field.classList.toggle("has-text", input.value !== "");
+        run(norm(input.value));
+    };
+    input.addEventListener("input", go);
+    input.addEventListener("keydown", e => { if (e.key === "Escape" && input.value) { input.value = ""; go(); } });
+    field.querySelector(".clear").onclick = () => { input.value = ""; go(); input.focus(); };
+    document.querySelectorAll('[data-fill="' + inputId + '"] button').forEach(b => {
+        b.onclick = () => { input.value = b.textContent; go(); };
+    });
+    go();
+}
+
+// ====================================
+// PORT VISA
+// ====================================
+function visaTone(v) {
+    v = v.toLowerCase();
+    if (v === "na") return "t-n";
+    if (v.includes("schengen") || v.includes("german")) return "t-info";
+    if (v.includes("oktb")) return "t-ok";
+    if (v.includes("chinese")) return "t-warn";
+    if (v.includes("panama")) return "t-vio";
+    return "t-n";
+}
+
+// Documents to prepare per visa type. [item, needs photocopy]
+const visaReq = {
+    "Schengen": [
+        ["Passport", 1], ["National seaman\u2019s book", 1], ["Basic training", 1],
+        ["Contract (OEC & POEA)", 1], ["E-registration form", 0], ["Ticket", 0], ["Waiver", 0]
+    ],
+    "Chinese": [
+        ["Passport", 1], ["National seaman\u2019s book", 1], ["Ticket", 0]
+    ],
+    "German": [
+        ["Passport", 1], ["National seaman\u2019s book", 1], ["Basic training", 1],
+        ["Contract (OEC & POEA)", 1], ["E-registration form", 0], ["Ticket", 0],
+        ["Waiver", 0], ["Authenticity certification", 0]
+    ]
+};
+
+// Visa strings can combine types, e.g. "OKTB / Schengen Visa"
+const reqFor = visa => Object.keys(visaReq).filter(k => visa.toLowerCase().includes(k.toLowerCase()));
+
+const CHEVRON = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+
+function portRow(p, open, q) {
+    const types = reqFor(p.visa);
+    if (!types.length) return makeRow(p.port, null, p.visa, visaTone(p.visa), q);
+
+    const d = el("details", "row");
+    d.open = open;
+    const sum = el("summary");
+    const right = el("div", "sum-right");
+    right.append(el("span", "chip " + visaTone(p.visa), p.visa));
+    right.insertAdjacentHTML("beforeend", CHEVRON);
+    sum.append(nameNode(p.port, q), right);
+    d.append(sum);
+
+    types.forEach(t => {
+        const ul = el("ul", "req");
+        ul.setAttribute("aria-label", t + " requirements");
+        visaReq[t].forEach(([item, copy]) => {
+            const li = el("li", null, item);
+            if (copy) li.append(el("span", "cp", "+ photocopy"));
+            ul.append(li);
+        });
+        if (types.length > 1) d.append(el("div", "meta", t + " requirements"));
+        d.append(ul);
+    });
+    return d;
+}
+
+bind("portSearch", q => {
+    if (!q) return paint("portResults", [], "Type a port name or visa type to see what is required.");
+    const m = ports.filter(p => p.port.toLowerCase().includes(q) || p.visa.toLowerCase().includes(q));
+    paint("portResults",
+        m.map(p => portRow(p, m.length === 1, q)),
+        "No port or visa type matches that. Check the spelling.",
+        plural(m.length, "port", "ports"));
+});
+
+// ====================================
+// PANAMA VESSEL
+// ====================================
+bind("vesselSearch", q => {
+    if (!q) return paint("vesselResults", [], "Type a vessel name to check the Panama form.");
+    const m = panamaVessels.filter(v => v.toLowerCase().includes(q));
+    paint("vesselResults",
+        m.map(v => makeRow(v, null, "Panama form required", "t-vio", q)),
+        "Vessel not listed. No Panama form on record.",
+        plural(m.length, "vessel", "vessels"));
+});
+
+// ====================================
+// DEPARTMENT + NCIII (MERGED)
+// ====================================
+// [column1, department, position, ncIIIStatus]  (status is "" when not in the NCIII list)
+const combinedRecords = (() => {
+    const key = (d, p) => (d + "|" + p).toLowerCase();
+    const nc = new Map(ncIIIRecords.map(r => [key(r[0], r[1]), r[2]]));
+    const used = new Set(), list = [];
+    departmentRecords.forEach(r => {
+        const k = key(r[1], r[2]);
+        if (nc.has(k)) used.add(k);
+        list.push([r[0], r[1], r[2], nc.get(k) || ""]);
+    });
+    ncIIIRecords.forEach(r => {
+        if (!used.has(key(r[0], r[1]))) list.push(["-", r[0], r[1], r[2]]);
+    });
+    return list;
+})();
+
+let ncFilter = "all";
+const runDepartment = () => {
+    const q = norm($("departmentSearch").value);
+    if (!q) return paint("departmentResults", [], "Type a position or department to see its NCIII status.");
+    const m = combinedRecords.filter(r =>
+        r.some(v => v.toLowerCase().includes(q)) &&
+        (ncFilter === "all" || (ncFilter === "req") === !!r[3]));
+    paint("departmentResults",
+        m.map(r => {
+            const meta = [kv("Department", r[1])];
+            if (r[0] !== "-") meta.push(kv("Column 1", r[0]));
+            return r[3]
+                ? makeRow(r[2], meta, "NCIII required: " + r[3], "t-ok", q)
+                : makeRow(r[2], meta, "NCIII not required", "t-n", q);
+        }),
+        "No position matches. Check the spelling or change the filter.",
+        plural(m.length, "position", "positions"));
+};
+bind("departmentSearch", runDepartment);
+document.querySelectorAll("#ncFilter button").forEach(b => {
+    b.onclick = () => {
+        ncFilter = b.dataset.f;
+        document.querySelectorAll("#ncFilter button").forEach(x => x.setAttribute("aria-pressed", x === b));
+        runDepartment();
+    };
+});
+
+})();
+</script>
+</body>
+
+</html>
